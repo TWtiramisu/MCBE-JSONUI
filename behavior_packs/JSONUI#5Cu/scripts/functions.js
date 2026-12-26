@@ -4,6 +4,9 @@ import * as shop from "./shop";
 
 // 獨立返回上一頁按鈕標記（對應 server_form.json 的 ui_back_button_item）
 export const BACK_BUTTON_TEXT = '§<back>';
+// 雙欄商場左側分類標記（對應 server_form.json 的 shop_split_category_item）
+export const SHOP_CAT_PREFIX = '§<cat>';
+export const SHOP_CAT_ACTIVE_PREFIX = '§<cat>§<act>';
 
 // 玩家擁有可裝配頭像
 export const PREFIX_allAvatars = 'hs:avatar:';
