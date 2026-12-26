@@ -507,7 +507,7 @@
             {
                 "player_profile_form": {
                     "type": "panel",
-                    "size": [224, 98],
+                    "size": [168, 94],
                     "layer": 2,
                     "controls": [
                         {
@@ -543,7 +543,10 @@
                                                     }
                                                 },
                                                 {
-                                                    "ui_form_subtitle@server_form.ui_form_subtitle": {}
+                                                    "ui_form_subtitle@server_form.ui_form_subtitle": {
+                                                        "$subtitle_alignment": "left",
+                                                        "$subtitle_width": "100% - 16px"
+                                                    }
                                                 },
                                                 {
                                                     "button_panel@server_form.shop_confirm_stack_panel": {}
@@ -876,7 +879,11 @@
     "ui_form_subtitle": {
         "type": "stack_panel",
         "orientation": "vertical",
+        "anchor_from": "top_middle",
+        "anchor_to": "top_middle",
         "size": ["100%", "100%c"],
+        "$subtitle_alignment|default": "center",
+        "$subtitle_width|default": "100%",
         "layer": 8,
         "bindings": [
             {
@@ -898,16 +905,18 @@
             {
                 "subtitle_text_panel": {
                     "type": "panel",
+                    "anchor_from": "top_middle",
+                    "anchor_to": "top_middle",
                     "size": ["100%", "100%c"],
                     "controls": [
                         {
                             "subtitle_label": {
                                 "type": "label",
-                                "size": ["100%", "default"],
+                                "size": ["$subtitle_width", "default"],
                                 "anchor_from": "center",
                                 "anchor_to": "center",
                                 "text": "#form_text",
-                                "text_alignment": "center",
+                                "text_alignment": "$subtitle_alignment",
                                 "shadow": true,
                                 "layer": 8,
                                 "bindings": [
