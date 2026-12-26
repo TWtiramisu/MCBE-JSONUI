@@ -53,9 +53,6 @@
                                         }
                                     },
                                     {
-                                        "ui_back_button_container@server_form.ui_back_button_container": {}
-                                    },
-                                    {
                                         "ui_form_background@server_form.ui_form_background": {}
                                     },
                                     {
@@ -252,9 +249,6 @@
                                             "offset": [8, -8],
                                             "layer": 64
                                         }
-                                    },
-                                    {
-                                        "ui_back_button_container@server_form.ui_back_button_container": {}
                                     },
                                     {
                                         "ui_form_background@server_form.ui_form_background": {}
@@ -1005,18 +999,6 @@
 
         "type": "panel",
         "size": "$padding",
-        "bindings": [
-            {
-                "binding_name": "#form_button_text",
-                "binding_type": "collection",
-                "binding_collection_name": "form_buttons"
-            },
-            {
-                "binding_type": "view",
-                "source_property_name": "((#form_button_text - '§<back>') = #form_button_text)",
-                "target_property_name": "#visible"
-            }
-        ],
         "controls": [
             {
                 "button_wrapper": {
@@ -1131,18 +1113,6 @@
 
         "type": "panel",
         "size": "$padding",
-        "bindings": [
-            {
-                "binding_name": "#form_button_text",
-                "binding_type": "collection",
-                "binding_collection_name": "form_buttons"
-            },
-            {
-                "binding_type": "view",
-                "source_property_name": "((#form_button_text - '§<back>') = #form_button_text)",
-                "target_property_name": "#visible"
-            }
-        ],
         "controls": [
             {
                 "button_wrapper": {
@@ -1259,18 +1229,6 @@
 
         "type": "panel",
         "size": "$padding",
-        "bindings": [
-            {
-                "binding_name": "#form_button_text",
-                "binding_type": "collection",
-                "binding_collection_name": "form_buttons"
-            },
-            {
-                "binding_type": "view",
-                "source_property_name": "((#form_button_text - '§<back>') = #form_button_text)",
-                "target_property_name": "#visible"
-            }
-        ],
         "controls": [
             {
                 "button_wrapper": {
@@ -1342,136 +1300,6 @@
                                             "anchor_from": "bottom_right",
                                             "anchor_to": "bottom_right",
                                             "text_alignment": "right",
-                                            "bindings": [
-                                                {
-                                                    "binding_name": "#form_button_text",
-                                                    "binding_type": "collection",
-                                                    "binding_collection_name": "form_buttons"
-                                                }
-                                            ]
-                                        }
-                                    },
-                                    {
-                                        "button_hitbox@common_buttons.light_text_button": {
-                                            "$pressed_button_name": "button.form_button_click",
-                                            "anchor_from": "top_left",
-                                            "anchor_to": "top_left",
-                                            "size": "$button_size",
-                                            "$button_text": "#null",
-                                            "$button_text_binding_type": "collection",
-                                            "$button_text_grid_collection_name": "form_buttons",
-                                            "$button_text_max_size": ["100%", 20],
-                                            "bindings": [
-                                                {
-                                                    "binding_type": "collection_details",
-                                                    "binding_collection_name": "form_buttons"
-                                                }
-                                            ]
-                                        }
-                                    }
-                                ]
-                            }
-                        }
-                    ]
-                }
-            }
-        ]
-    },
-
-    "shop_category_button": {
-        "$padding|default": [114, 22],
-        "$button_size|default": [110, 19],
-        "$icon_size|default": [14, 14],
-
-        "$default_button_texture": "textures/custom_ui/custom_bg",
-        "$hover_button_texture": "textures/custom_ui/custom_bg_hover",
-        "$pressed_button_texture": "textures/custom_ui/custom_bg_hover",
-
-        "type": "panel",
-        "size": "$padding",
-        "bindings": [
-            {
-                "binding_name": "#form_button_text",
-                "binding_type": "collection",
-                "binding_collection_name": "form_buttons"
-            },
-            {
-                "binding_type": "view",
-                "source_property_name": "((#form_button_text - '§<back>') = #form_button_text)",
-                "target_property_name": "#visible"
-            }
-        ],
-        "controls": [
-            {
-                "button_wrapper": {
-                    "type": "panel",
-                    "size": "$button_size",
-                    "bindings": [
-                        {
-                            "binding_name": "#form_button_text",
-                            "binding_type": "collection",
-                            "binding_collection_name": "form_buttons"
-                        },
-                        {
-                            "binding_type": "view",
-                            "source_property_name": "((#form_button_text - '§<back>') = #form_button_text)",
-                            "target_property_name": "#visible"
-                        }
-                    ],
-                    "controls": [
-                        {
-                            "button_content": {
-                                "type": "panel",
-                                "size": "$button_size",
-                                "bindings": [
-                                    {
-                                        "binding_type": "view",
-                                        "source_control_name": "button_icon",
-                                        "resolve_sibling_scope": true,
-                                        "source_property_name": "(not (#texture = ''))",
-                                        "target_property_name": "#visible"
-                                    }
-                                ],
-                                "controls": [
-                                    {
-                                        "button_icon": {
-                                            "type": "image",
-                                            "layer": 200,
-                                            "size": "$icon_size",
-                                            "anchor_from": "left_middle",
-                                            "anchor_to": "left_middle",
-                                            "offset": [3, 0],
-                                            "bindings": [
-                                                {
-                                                    "binding_name": "#form_button_texture",
-                                                    "binding_name_override": "#texture",
-                                                    "binding_type": "collection",
-                                                    "binding_collection_name": "form_buttons"
-                                                },
-                                                {
-                                                    "binding_name": "#form_button_texture_file_system",
-                                                    "binding_name_override": "#texture_file_system",
-                                                    "binding_type": "collection",
-                                                    "binding_collection_name": "form_buttons"
-                                                },
-                                                {
-                                                    "binding_type": "view",
-                                                    "source_property_name": "(not ((#texture = '') or (#texture = 'loading')))",
-                                                    "target_property_name": "#visible"
-                                                }
-                                            ]
-                                        }
-                                    },
-                                    {
-                                        "button_label": {
-                                            "type": "label",
-                                            "text": "#form_button_text",
-                                            "layer": 32,
-                                            "color": [1, 1, 1],
-                                            "shadow": true,
-                                            "anchor_from": "left_middle",
-                                            "anchor_to": "left_middle",
-                                            "offset": [21, 0],
                                             "bindings": [
                                                 {
                                                     "binding_name": "#form_button_text",
@@ -1972,18 +1800,6 @@
 
         "type": "panel",
         "size": "$padding",
-        "bindings": [
-            {
-                "binding_name": "#form_button_text",
-                "binding_type": "collection",
-                "binding_collection_name": "form_buttons"
-            },
-            {
-                "binding_type": "view",
-                "source_property_name": "(((#form_button_text - '§<back>') = #form_button_text) and ((#form_button_text - '§<cat>') = #form_button_text))",
-                "target_property_name": "#visible"
-            }
-        ],
         "controls": [
             {
                 "button_wrapper": {
@@ -2102,18 +1918,6 @@
 
         "type": "panel",
         "size": "$padding",
-        "bindings": [
-            {
-                "binding_name": "#form_button_text",
-                "binding_type": "collection",
-                "binding_collection_name": "form_buttons"
-            },
-            {
-                "binding_type": "view",
-                "source_property_name": "((#form_button_text - '§<back>') = #form_button_text)",
-                "target_property_name": "#visible"
-            }
-        ],
         "controls": [
             {
                 "button_wrapper": {
@@ -2278,18 +2082,6 @@
                 "button_wrapper": {
                     "type": "panel",
                     "size": "$button_size",
-                    "bindings": [
-                        {
-                            "binding_name": "#form_button_text",
-                            "binding_type": "collection",
-                            "binding_collection_name": "form_buttons"
-                        },
-                        {
-                            "binding_type": "view",
-                            "source_property_name": "((#form_button_text - '§<back>') = #form_button_text)",
-                            "target_property_name": "#visible"
-                        }
-                    ],
                     "controls": [
                         {
                             "button_content": {

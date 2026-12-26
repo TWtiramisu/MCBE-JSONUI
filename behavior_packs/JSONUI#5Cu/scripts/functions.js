@@ -131,11 +131,7 @@ export function whatPlayerBought(player, itemObj, categoryIndex, onBack) {
     buyForm.button(BACK_BUTTON_TEXT, '');
 
     const goBackToCategory = () => {
-        if (categoryIndex !== undefined) {
-            shop.open_seriesShopForm(player, categoryIndex, onBack);
-        } else {
-            shop.open_shopForm(player, onBack);
-        }
+        shop.open_shopForm(player, onBack, categoryIndex);
     };
 
     buyForm.show(player).then(r => {
@@ -219,11 +215,7 @@ export function returnWhatPlayerBought(player, itemObj, buyCount, categoryIndex,
 
     const goBack = () => {
         if (isSingleOnly) {
-            if (categoryIndex !== undefined) {
-                shop.open_seriesShopForm(player, categoryIndex, onBack);
-            } else {
-                shop.open_shopForm(player, onBack);
-            }
+            shop.open_shopForm(player, onBack, categoryIndex);
         } else {
             whatPlayerBought(player, itemObj, categoryIndex, onBack);
         }
