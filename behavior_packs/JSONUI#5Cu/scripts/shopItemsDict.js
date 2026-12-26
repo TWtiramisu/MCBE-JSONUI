@@ -2,6 +2,8 @@ export const shopItemsDict = {
     buildings: {
         title: '建築方塊',
         texture: 'textures/ui/icon_recipe_construction',
+
+        // 石頭系列 (5 + 2)
         smooth_stone: {
             name: '平滑石頭',
             id: 'minecraft:smooth_stone',
@@ -32,6 +34,16 @@ export const shopItemsDict = {
             price: 0,
             texture: 'textures/blocks/stonebrick_carved'
         },
+        placeholder_buildings_1: {
+            name: '佔位符',
+            texture: 'textures/ui/icon_none'
+        },
+        placeholder_buildings_2: {
+            name: '佔位符',
+            texture: 'textures/ui/icon_none'
+        },
+
+        // 拋光岩石與玄武岩 (5 + 2)
         polished_granite: {
             name: '拋光花崗岩',
             id: 'minecraft:polished_granite',
@@ -49,6 +61,40 @@ export const shopItemsDict = {
             id: 'minecraft:polished_andesite',
             price: 0,
             texture: 'textures/blocks/stone_andesite_smooth'
+        },
+        smooth_basalt: {
+            name: '平滑玄武岩',
+            id: 'minecraft:smooth_basalt',
+            price: 0,
+            texture: 'textures/blocks/smooth_basalt'
+        },
+        polished_basalt: {
+            name: '拋光玄武岩',
+            id: 'minecraft:polished_basalt',
+            price: 0,
+            texture: 'textures/blocks/polished_basalt_side'
+        },
+        placeholder_buildings_3: {
+            name: '佔位符',
+            texture: 'textures/ui/icon_none'
+        },
+        placeholder_buildings_4: {
+            name: '佔位符',
+            texture: 'textures/ui/icon_none'
+        },
+
+        // 深板岩系列 (6 + 1)
+        polished_deepslate: {
+            name: '拋光深板岩',
+            id: 'minecraft:polished_deepslate',
+            price: 0,
+            texture: 'textures/blocks/deepslate/polished_deepslate'
+        },
+        chiseled_deepslate: {
+            name: '浮雕深板岩',
+            id: 'minecraft:chiseled_deepslate',
+            price: 0,
+            texture: 'textures/blocks/deepslate/chiseled_deepslate'
         },
         deepslate_bricks: {
             name: '深板岩磚',
@@ -74,36 +120,50 @@ export const shopItemsDict = {
             price: 0,
             texture: 'textures/blocks/deepslate/cracked_deepslate_tiles'
         },
-        chiseled_deepslate: {
-            name: '浮雕深板岩',
-            id: 'minecraft:chiseled_deepslate',
-            price: 0,
-            texture: 'textures/blocks/deepslate/chiseled_deepslate'
+        placeholder_buildings_5: {
+            name: '佔位符',
+            texture: 'textures/ui/icon_none'
         },
-        polished_deepslate: {
-            name: '拋光深板岩',
-            id: 'minecraft:polished_deepslate',
+
+        // 凝灰岩系列 (4 + 3)
+        polished_tuff: {
+            name: '拋光凝灰岩',
+            id: 'minecraft:polished_tuff',
             price: 0,
-            texture: 'textures/blocks/deepslate/polished_deepslate'
+            texture: 'textures/blocks/polished_tuff'
         },
-        smooth_basalt: {
-            name: '平滑玄武岩',
-            id: 'minecraft:smooth_basalt',
+        chiseled_tuff: {
+            name: '浮雕凝灰岩',
+            id: 'minecraft:chiseled_tuff',
             price: 0,
-            texture: 'textures/blocks/smooth_basalt'
+            texture: 'textures/blocks/chiseled_tuff'
         },
-        polished_basalt: {
-            name: '拋光玄武岩',
-            id: 'minecraft:polished_basalt',
+        tuff_bricks: {
+            name: '凝灰岩磚',
+            id: 'minecraft:tuff_bricks',
             price: 0,
-            texture: 'textures/blocks/polished_basalt_side'
+            texture: 'textures/blocks/tuff_bricks'
         },
-        gilded_blackstone: {
-            name: '鑲金黑石',
-            id: 'minecraft:gilded_blackstone',
+        chiseled_tuff_bricks: {
+            name: '浮雕凝灰岩磚',
+            id: 'minecraft:chiseled_tuff_bricks',
             price: 0,
-            texture: 'textures/blocks/gilded_blackstone'
+            texture: 'textures/blocks/chiseled_tuff_bricks'
         },
+        placeholder_buildings_6: {
+            name: '佔位符',
+            texture: 'textures/ui/icon_none'
+        },
+        placeholder_buildings_7: {
+            name: '佔位符',
+            texture: 'textures/ui/icon_none'
+        },
+        placeholder_buildings_8: {
+            name: '佔位符',
+            texture: 'textures/ui/icon_none'
+        },
+
+        // 黑石系列 (5 + 2)
         polished_blackstone: {
             name: '拋光黑石',
             id: 'minecraft:polished_blackstone',
@@ -128,6 +188,22 @@ export const shopItemsDict = {
             price: 0,
             texture: 'textures/blocks/cracked_polished_blackstone_bricks'
         },
+        gilded_blackstone: {
+            name: '鑲金黑石',
+            id: 'minecraft:gilded_blackstone',
+            price: 0,
+            texture: 'textures/blocks/gilded_blackstone'
+        },
+        placeholder_buildings_9: {
+            name: '佔位符',
+            texture: 'textures/ui/icon_none'
+        },
+        placeholder_buildings_10: {
+            name: '佔位符',
+            texture: 'textures/ui/icon_none'
+        },
+
+        // 砂岩系列 (4 + 3)
         sandstone: {
             name: '砂岩',
             id: 'minecraft:sandstone',
@@ -152,6 +228,20 @@ export const shopItemsDict = {
             price: 0,
             texture: 'textures/blocks/sandstone_top'
         },
+        placeholder_buildings_11: {
+            name: '佔位符',
+            texture: 'textures/ui/icon_none'
+        },
+        placeholder_buildings_12: {
+            name: '佔位符',
+            texture: 'textures/ui/icon_none'
+        },
+        placeholder_buildings_13: {
+            name: '佔位符',
+            texture: 'textures/ui/icon_none'
+        },
+
+        // 紅砂岩系列 (4 + 3)
         red_sandstone: {
             name: '紅砂岩',
             id: 'minecraft:red_sandstone',
@@ -176,17 +266,25 @@ export const shopItemsDict = {
             price: 0,
             texture: 'textures/blocks/red_sandstone_top'
         },
+        placeholder_buildings_14: {
+            name: '佔位符',
+            texture: 'textures/ui/icon_none'
+        },
+        placeholder_buildings_15: {
+            name: '佔位符',
+            texture: 'textures/ui/icon_none'
+        },
+        placeholder_buildings_16: {
+            name: '佔位符',
+            texture: 'textures/ui/icon_none'
+        },
+
+        // 地獄磚系列 (4 + 3)
         nether_brick: {
             name: '地獄磚',
             id: 'minecraft:nether_brick',
             price: 0,
             texture: 'textures/blocks/nether_brick'
-        },
-        red_nether_brick: {
-            name: '紅地獄磚',
-            id: 'minecraft:red_nether_brick',
-            price: 0,
-            texture: 'textures/blocks/red_nether_brick'
         },
         cracked_nether_bricks: {
             name: '裂紋地獄磚',
@@ -200,6 +298,26 @@ export const shopItemsDict = {
             price: 0,
             texture: 'textures/blocks/chiseled_nether_bricks'
         },
+        red_nether_brick: {
+            name: '紅地獄磚',
+            id: 'minecraft:red_nether_brick',
+            price: 0,
+            texture: 'textures/blocks/red_nether_brick'
+        },
+        placeholder_buildings_17: {
+            name: '佔位符',
+            texture: 'textures/ui/icon_none'
+        },
+        placeholder_buildings_18: {
+            name: '佔位符',
+            texture: 'textures/ui/icon_none'
+        },
+        placeholder_buildings_19: {
+            name: '佔位符',
+            texture: 'textures/ui/icon_none'
+        },
+
+        // 石英系列 (5 + 2)
         quartz_block: {
             name: '石英方塊',
             id: 'minecraft:quartz_block',
@@ -207,7 +325,7 @@ export const shopItemsDict = {
             texture: 'textures/blocks/quartz_block_top'
         },
         chiseled_quartz_block: {
-            name: '浮雕石英方塊	',
+            name: '浮雕石英方塊',
             id: 'minecraft:chiseled_quartz_block',
             price: 0,
             texture: 'textures/blocks/quartz_block_chiseled'
@@ -230,6 +348,16 @@ export const shopItemsDict = {
             price: 0,
             texture: 'textures/blocks/quartz_bricks'
         },
+        placeholder_buildings_20: {
+            name: '佔位符',
+            texture: 'textures/ui/icon_none'
+        },
+        placeholder_buildings_21: {
+            name: '佔位符',
+            texture: 'textures/ui/icon_none'
+        },
+
+        // 海磷石／終界石／紫珀系列 (4 + 3)
         prismarine_bricks: {
             name: '海磷石磚',
             id: 'minecraft:prismarine_bricks',
@@ -254,29 +382,43 @@ export const shopItemsDict = {
             price: 0,
             texture: 'textures/blocks/purpur_pillar'
         },
-        tuff_bricks: {
-            name: '凝灰岩磚',
-            id: 'minecraft:tuff_bricks',
-            price: 0,
-            texture: 'textures/blocks/tuff_bricks'
+        placeholder_buildings_22: {
+            name: '佔位符',
+            texture: 'textures/ui/icon_none'
         },
-        chiseled_tuff_bricks: {
-            name: '浮雕凝灰岩磚',
-            id: 'minecraft:chiseled_tuff_bricks',
-            price: 0,
-            texture: 'textures/blocks/chiseled_tuff_bricks'
+        placeholder_buildings_23: {
+            name: '佔位符',
+            texture: 'textures/ui/icon_none'
         },
+        placeholder_buildings_24: {
+            name: '佔位符',
+            texture: 'textures/ui/icon_none'
+        },
+
+        // 紅磚／泥磚／樹脂磚系列 (6 + 1)
         brick_block: {
             name: '紅磚',
             id: 'minecraft:brick_block',
             price: 0,
             texture: 'textures/blocks/brick'
         },
+        packed_mud: {
+            name: '泥坯',
+            id: 'minecraft:packed_mud',
+            price: 0,
+            texture: 'textures/blocks/packed_mud'
+        },
         mud_bricks: {
             name: '泥磚',
             id: 'minecraft:mud_bricks',
             price: 0,
             texture: 'textures/blocks/mud_bricks'
+        },
+        resin_block: {
+            name: '樹脂方塊',
+            id: 'minecraft:resin_block',
+            price: 0,
+            texture: 'textures/blocks/resin_block'
         },
         resin_bricks: {
             name: '樹脂磚',
@@ -290,11 +432,55 @@ export const shopItemsDict = {
             price: 0,
             texture: 'textures/blocks/chiseled_resin_bricks'
         },
+        placeholder_buildings_25: {
+            name: '佔位符',
+            texture: 'textures/ui/icon_none'
+        },
+
+        // 銅方塊系列 (4 + 3)
+        copper_block: {
+            name: '銅方塊',
+            id: 'minecraft:copper_block',
+            price: 0,
+            texture: 'textures/blocks/copper_block'
+        },
+        exposed_copper: {
+            name: '斑駁的銅方塊',
+            id: 'minecraft:exposed_copper',
+            price: 0,
+            texture: 'textures/blocks/exposed_copper'
+        },
+        weathered_copper: {
+            name: '風化的銅方塊',
+            id: 'minecraft:weathered_copper',
+            price: 0,
+            texture: 'textures/blocks/weathered_copper'
+        },
+        oxidized_copper: {
+            name: '氧化的銅方塊',
+            id: 'minecraft:oxidized_copper',
+            price: 0,
+            texture: 'textures/blocks/oxidized_copper'
+        },
+        placeholder_buildings_26: {
+            name: '佔位符',
+            texture: 'textures/ui/icon_none'
+        },
+        placeholder_buildings_27: {
+            name: '佔位符',
+            texture: 'textures/ui/icon_none'
+        },
+        placeholder_buildings_28: {
+            name: '佔位符',
+            texture: 'textures/ui/icon_none'
+        },
     },
 
     natural: {
         title: '自然方塊',
         texture: 'textures/ui/icon_recipe_nature',
+
+        // 原木與竹方塊 (7 + 5 + 2)
         oak_log: {
             name: '橡木原木',
             id: 'minecraft:oak_log',
@@ -367,7 +553,178 @@ export const shopItemsDict = {
             price: 0,
             texture: 'textures/blocks/bamboo_block'
         },
+        placeholder_natural_1: {
+            name: '佔位符',
+            texture: 'textures/ui/icon_none'
+        },
+        placeholder_natural_2: {
+            name: '佔位符',
+            texture: 'textures/ui/icon_none'
+        },
 
+        // 剝皮原木與剝皮竹方塊 (7 + 5 + 2)
+        stripped_oak_log: {
+            name: '剝皮橡木原木',
+            id: 'minecraft:stripped_oak_log',
+            price: 0,
+            texture: 'textures/blocks/stripped_oak_log'
+        },
+        stripped_spruce_log: {
+            name: '剝皮杉木原木',
+            id: 'minecraft:stripped_spruce_log',
+            price: 0,
+            texture: 'textures/blocks/stripped_spruce_log'
+        },
+        stripped_birch_log: {
+            name: '剝皮樺木原木',
+            id: 'minecraft:stripped_birch_log',
+            price: 0,
+            texture: 'textures/blocks/stripped_birch_log'
+        },
+        stripped_jungle_log: {
+            name: '剝皮叢林木原木',
+            id: 'minecraft:stripped_jungle_log',
+            price: 0,
+            texture: 'textures/blocks/stripped_jungle_log'
+        },
+        stripped_acacia_log: {
+            name: '剝皮相思木原木',
+            id: 'minecraft:stripped_acacia_log',
+            price: 0,
+            texture: 'textures/blocks/stripped_acacia_log'
+        },
+        stripped_dark_oak_log: {
+            name: '剝皮黑橡木原木',
+            id: 'minecraft:stripped_dark_oak_log',
+            price: 0,
+            texture: 'textures/blocks/stripped_dark_oak_log'
+        },
+        stripped_mangrove_log: {
+            name: '剝皮紅樹林木原木',
+            id: 'minecraft:stripped_mangrove_log',
+            price: 0,
+            texture: 'textures/blocks/stripped_mangrove_log_side'
+        },
+        stripped_cherry_log: {
+            name: '剝皮櫻花木原木',
+            id: 'minecraft:stripped_cherry_log',
+            price: 0,
+            texture: 'textures/blocks/stripped_cherry_log_side'
+        },
+        stripped_pale_oak_log: {
+            name: '剝皮蒼白橡木原木',
+            id: 'minecraft:stripped_pale_oak_log',
+            price: 0,
+            texture: 'textures/blocks/stripped_pale_oak_log_side'
+        },
+        stripped_crimson_stem: {
+            name: '剝皮緋紅蕈柄',
+            id: 'minecraft:stripped_crimson_stem',
+            price: 0,
+            texture: 'textures/blocks/huge_fungus/stripped_crimson_stem_side'
+        },
+        stripped_warped_stem: {
+            name: '剝皮扭曲蕈柄',
+            id: 'minecraft:stripped_warped_stem',
+            price: 0,
+            texture: 'textures/blocks/huge_fungus/stripped_warped_stem_side'
+        },
+        stripped_bamboo_block: {
+            name: '剝皮竹方塊',
+            id: 'minecraft:stripped_bamboo_block',
+            price: 0,
+            texture: 'textures/blocks/stripped_bamboo_block'
+        },
+        placeholder_natural_3: {
+            name: '佔位符',
+            texture: 'textures/ui/icon_none'
+        },
+        placeholder_natural_4: {
+            name: '佔位符',
+            texture: 'textures/ui/icon_none'
+        },
+
+        // 樹葉系列 (7 + 4 + 3)
+        oak_leaves: {
+            name: '橡木樹葉',
+            id: 'minecraft:oak_leaves',
+            price: 0,
+            texture: 'textures/blocks/leaves_oak_carried'
+        },
+        spruce_leaves: {
+            name: '杉木樹葉',
+            id: 'minecraft:spruce_leaves',
+            price: 0,
+            texture: 'textures/blocks/leaves_spruce_carried'
+        },
+        birch_leaves: {
+            name: '樺木樹葉',
+            id: 'minecraft:birch_leaves',
+            price: 0,
+            texture: 'textures/blocks/leaves_birch_carried'
+        },
+        jungle_leaves: {
+            name: '叢林木樹葉',
+            id: 'minecraft:jungle_leaves',
+            price: 0,
+            texture: 'textures/blocks/leaves_jungle_carried'
+        },
+        acacia_leaves: {
+            name: '相思木樹葉',
+            id: 'minecraft:acacia_leaves',
+            price: 0,
+            texture: 'textures/blocks/leaves_acacia_carried'
+        },
+        dark_oak_leaves: {
+            name: '黑橡木樹葉',
+            id: 'minecraft:dark_oak_leaves',
+            price: 0,
+            texture: 'textures/blocks/leaves_big_oak_carried'
+        },
+        mangrove_leaves: {
+            name: '紅樹林木樹葉',
+            id: 'minecraft:mangrove_leaves',
+            price: 0,
+            texture: 'textures/blocks/mangrove_leaves_carried'
+        },
+        cherry_leaves: {
+            name: '櫻花木樹葉',
+            id: 'minecraft:cherry_leaves',
+            price: 0,
+            texture: 'textures/blocks/cherry_leaves'
+        },
+        pale_oak_leaves: {
+            name: '蒼白橡木樹葉',
+            id: 'minecraft:pale_oak_leaves',
+            price: 0,
+            texture: 'textures/blocks/pale_oak_leaves'
+        },
+        azalea_leaves: {
+            name: '杜鵑樹葉',
+            id: 'minecraft:azalea_leaves',
+            price: 0,
+            texture: 'textures/blocks/azalea_leaves'
+        },
+        azalea_leaves_flowered: {
+            name: '開花的杜鵑樹葉',
+            id: 'minecraft:azalea_leaves_flowered',
+            price: 0,
+            texture: 'textures/blocks/azalea_leaves_flowers'
+        },
+        placeholder_natural_5: {
+            name: '佔位符',
+            texture: 'textures/ui/icon_none'
+        },
+        placeholder_natural_6: {
+            name: '佔位符',
+            texture: 'textures/ui/icon_none'
+        },
+        placeholder_natural_7: {
+            name: '佔位符',
+            texture: 'textures/ui/icon_none'
+        },
+
+        // 主世界基礎石材 (6 + 1)
         stone: {
             name: '石頭',
             id: 'minecraft:stone',
@@ -404,6 +761,12 @@ export const shopItemsDict = {
             price: 0,
             texture: 'textures/blocks/stone_andesite'
         },
+        placeholder_natural_8: {
+            name: '佔位符',
+            texture: 'textures/ui/icon_none'
+        },
+
+        // 深層與洞穴岩石 (5 + 2)
         deepslate: {
             name: '深板岩',
             id: 'minecraft:deepslate',
@@ -434,6 +797,16 @@ export const shopItemsDict = {
             price: 0,
             texture: 'textures/blocks/dripstone_block'
         },
+        placeholder_natural_9: {
+            name: '佔位符',
+            texture: 'textures/ui/icon_none'
+        },
+        placeholder_natural_10: {
+            name: '佔位符',
+            texture: 'textures/ui/icon_none'
+        },
+
+        // 地獄與終界岩石 (6 + 1)
         basalt: {
             name: '玄武岩',
             id: 'minecraft:basalt',
@@ -470,17 +843,23 @@ export const shopItemsDict = {
             price: 0,
             texture: 'textures/blocks/end_stone'
         },
-        crying_obsidian: {
-            name: '哭泣的黑曜石',
-            id: 'minecraft:crying_obsidian',
-            price: 0,
-            texture: 'textures/blocks/crying_obsidian'
+        placeholder_natural_11: {
+            name: '佔位符',
+            texture: 'textures/ui/icon_none'
         },
+
+        // 黑曜石／紫水晶／海磷石 (6 + 1)
         obsidian: {
             name: '黑曜石',
             id: 'minecraft:obsidian',
             price: 0,
             texture: 'textures/blocks/obsidian'
+        },
+        crying_obsidian: {
+            name: '哭泣的黑曜石',
+            id: 'minecraft:crying_obsidian',
+            price: 0,
+            texture: 'textures/blocks/crying_obsidian'
         },
         amethyst_block: {
             name: '紫水晶方塊',
@@ -506,7 +885,12 @@ export const shopItemsDict = {
             price: 0,
             texture: 'textures/blocks/prismarine_dark'
         },
+        placeholder_natural_12: {
+            name: '佔位符',
+            texture: 'textures/ui/icon_none'
+        },
 
+        // 沙礫黏土泥巴 (5 + 2)
         sand: {
             name: '沙',
             id: 'minecraft:sand',
@@ -537,6 +921,16 @@ export const shopItemsDict = {
             price: 0,
             texture: 'textures/blocks/mud'
         },
+        placeholder_natural_13: {
+            name: '佔位符',
+            texture: 'textures/ui/icon_none'
+        },
+        placeholder_natural_14: {
+            name: '佔位符',
+            texture: 'textures/ui/icon_none'
+        },
+
+        // 草地與土壤／樹根 (7 + 5 + 2)
         grass_block: {
             name: '草地',
             id: 'minecraft:grass_block',
@@ -579,6 +973,12 @@ export const shopItemsDict = {
             price: 0,
             texture: 'textures/blocks/mangrove_roots_side'
         },
+        muddy_mangrove_roots: {
+            name: '泥濘紅樹林木根',
+            id: 'minecraft:muddy_mangrove_roots',
+            price: 0,
+            texture: 'textures/blocks/muddy_mangrove_roots_side'
+        },
         soul_sand: {
             name: '靈魂砂',
             id: 'minecraft:soul_sand',
@@ -603,6 +1003,98 @@ export const shopItemsDict = {
             price: 0,
             texture: 'textures/blocks/pale_moss_block'
         },
+        placeholder_natural_15: {
+            name: '佔位符',
+            texture: 'textures/ui/icon_none'
+        },
+        placeholder_natural_16: {
+            name: '佔位符',
+            texture: 'textures/ui/icon_none'
+        },
+
+        // 生態自然與巨型蘑菇方塊 (7)
+        bone_block: {
+            name: '骨塊',
+            id: 'minecraft:bone_block',
+            price: 0,
+            texture: 'textures/blocks/bone_block_side'
+        },
+        magma: {
+            name: '岩漿塊',
+            id: 'minecraft:magma',
+            price: 0,
+            texture: 'textures/blocks/magma'
+        },
+        nether_wart_block: {
+            name: '地獄疙瘩塊',
+            id: 'minecraft:nether_wart_block',
+            price: 0,
+            texture: 'textures/blocks/nether_wart_block'
+        },
+        warped_wart_block: {
+            name: '扭曲疙瘩塊',
+            id: 'minecraft:warped_wart_block',
+            price: 0,
+            texture: 'textures/blocks/warped_wart_block'
+        },
+        red_mushroom_block: {
+            name: '紅色蘑菇方塊',
+            id: 'minecraft:red_mushroom_block',
+            price: 0,
+            texture: 'textures/blocks/mushroom_block_skin_red'
+        },
+        brown_mushroom_block: {
+            name: '棕色蘑菇方塊',
+            id: 'minecraft:brown_mushroom_block',
+            price: 0,
+            texture: 'textures/blocks/mushroom_block_skin_brown'
+        },
+        mushroom_stem: {
+            name: '蘑菇柄',
+            id: 'minecraft:mushroom_stem',
+            price: 0,
+            texture: 'textures/blocks/mushroom_block_skin_stem'
+        },
+
+        // 冰雪系列 (4 + 3)
+        snow: {
+            name: '雪塊',
+            id: 'minecraft:snow',
+            price: 0,
+            texture: 'textures/blocks/snow'
+        },
+        ice: {
+            name: '冰',
+            id: 'minecraft:ice',
+            price: 0,
+            texture: 'textures/blocks/ice'
+        },
+        packed_ice: {
+            name: '冰磚',
+            id: 'minecraft:packed_ice',
+            price: 0,
+            texture: 'textures/blocks/ice_packed'
+        },
+        blue_ice: {
+            name: '藍冰',
+            id: 'minecraft:blue_ice',
+            price: 0,
+            texture: 'textures/blocks/blue_ice'
+        },
+        placeholder_natural_17: {
+            name: '佔位符',
+            texture: 'textures/ui/icon_none'
+        },
+        placeholder_natural_18: {
+            name: '佔位符',
+            texture: 'textures/ui/icon_none'
+        },
+        placeholder_natural_19: {
+            name: '佔位符',
+            texture: 'textures/ui/icon_none'
+        },
+
+        // 農作與生態特殊方塊 (6 + 1)
         cactus: {
             name: '仙人掌',
             id: 'minecraft:cactus',
@@ -621,17 +1113,35 @@ export const shopItemsDict = {
             price: 0,
             texture: 'textures/blocks/melon_side'
         },
-        snow: {
-            name: '雪塊',
-            id: 'minecraft:snow',
+        bee_nest: {
+            name: '蜂窩',
+            id: 'minecraft:bee_nest',
             price: 0,
-            texture: 'textures/blocks/snow'
+            texture: 'textures/blocks/bee_nest_front'
+        },
+        chorus_flower: {
+            name: '歌萊花',
+            id: 'minecraft:chorus_flower',
+            price: 0,
+            texture: 'textures/blocks/chorus_flower'
+        },
+        creaking_heart: {
+            name: '嘎枝之心',
+            id: 'minecraft:creaking_heart',
+            price: 0,
+            texture: 'textures/blocks/creaking_heart_side_active'
+        },
+        placeholder_natural_20: {
+            name: '佔位符',
+            texture: 'textures/ui/icon_none'
         },
     },
 
     decorative: {
         title: "裝飾方塊",
         texture: 'textures/ui/icon_balloon',
+
+        // 方塊光源 (6 + 1)
         glowstone: {
             name: '螢光石',
             id: 'minecraft:glowstone',
@@ -668,6 +1178,12 @@ export const shopItemsDict = {
             price: 0,
             texture: 'textures/blocks/ochre_froglight_side'
         },
+        placeholder_decorative_1: {
+            name: '佔位符',
+            texture: 'textures/ui/icon_none'
+        },
+
+        // 燈火／營火／蠟燭光源 (7)
         torch: {
             name: '火把',
             id: 'minecraft:torch',
@@ -692,6 +1208,26 @@ export const shopItemsDict = {
             price: 0,
             texture: 'textures/items/soul_lantern'
         },
+        campfire: {
+            name: '營火',
+            id: 'minecraft:campfire',
+            price: 0,
+            texture: 'textures/items/campfire'
+        },
+        soul_campfire: {
+            name: '靈魂營火',
+            id: 'minecraft:soul_campfire',
+            price: 0,
+            texture: 'textures/items/soul_campfire'
+        },
+        candle: {
+            name: '蠟燭',
+            id: 'minecraft:candle',
+            price: 0,
+            texture: 'textures/items/candles/candle'
+        },
+
+        // 其他光源 (4 + 3)
         end_rod: {
             name: '終界燭',
             id: 'minecraft:end_rod',
@@ -704,7 +1240,32 @@ export const shopItemsDict = {
             price: 0,
             texture: 'textures/items/sea_pickle'
         },
+        lit_pumpkin: {
+            name: '南瓜燈',
+            id: 'minecraft:lit_pumpkin',
+            price: 0,
+            texture: 'textures/blocks/pumpkin_face_on'
+        },
+        redstone_lamp: {
+            name: '紅石燈',
+            id: 'minecraft:redstone_lamp',
+            price: 0,
+            texture: 'textures/blocks/redstone_lamp_on'
+        },
+        placeholder_decorative_2: {
+            name: '佔位符',
+            texture: 'textures/ui/icon_none'
+        },
+        placeholder_decorative_3: {
+            name: '佔位符',
+            texture: 'textures/ui/icon_none'
+        },
+        placeholder_decorative_4: {
+            name: '佔位符',
+            texture: 'textures/ui/icon_none'
+        },
 
+        // 洞穴與特殊裝飾 (7)
         amethyst_cluster: {
             name: '紫水晶晶簇',
             id: 'minecraft:amethyst_cluster',
@@ -741,35 +1302,221 @@ export const shopItemsDict = {
             price: 0,
             texture: 'textures/blocks/sponge'
         },
-        ice: {
-            name: '冰',
-            id: 'minecraft:ice',
-            price: 0,
-            texture: 'textures/blocks/ice'
-        },
-        packed_ice: {
-            name: '冰磚',
-            id: 'minecraft:packed_ice',
-            price: 0,
-            texture: 'textures/blocks/ice_packed'
-        },
-        blue_ice: {
-            name: '藍冰',
-            id: 'minecraft:blue_ice',
-            price: 0,
-            texture: 'textures/blocks/blue_ice'
-        },
         web: {
             name: '蜘蛛網',
             id: 'minecraft:web',
             price: 0,
             texture: 'textures/blocks/web'
         },
+
+        // 室內裝飾原件 (5 + 2)
+        flower_pot: {
+            name: '花盆',
+            id: 'minecraft:flower_pot',
+            price: 0,
+            texture: 'textures/items/flower_pot'
+        },
+        chain: {
+            name: '鎖鏈',
+            id: 'minecraft:chain',
+            price: 0,
+            texture: 'textures/items/chain'
+        },
+        iron_bars: {
+            name: '鐵柵欄',
+            id: 'minecraft:iron_bars',
+            price: 0,
+            texture: 'textures/blocks/iron_bars'
+        },
+        bell: {
+            name: '鐘',
+            id: 'minecraft:bell',
+            price: 0,
+            texture: 'textures/items/villagebell'
+        },
+        lightning_rod: {
+            name: '避雷針',
+            id: 'minecraft:lightning_rod',
+            price: 0,
+            texture: 'textures/blocks/lightning_rod'
+        },
+        placeholder_decorative_5: {
+            name: '佔位符',
+            texture: 'textures/ui/icon_none'
+        },
+        placeholder_decorative_6: {
+            name: '佔位符',
+            texture: 'textures/ui/icon_none'
+        },
+
+        // 展示與書櫃 (3 + 4)
+        frame: {
+            name: '物品展示框',
+            id: 'minecraft:frame',
+            price: 0,
+            texture: 'textures/items/item_frame'
+        },
+        glow_frame: {
+            name: '螢光物品展示框',
+            id: 'minecraft:glow_frame',
+            price: 0,
+            texture: 'textures/items/glow_item_frame'
+        },
+        chiseled_bookshelf: {
+            name: '浮雕書櫃',
+            id: 'minecraft:chiseled_bookshelf',
+            price: 0,
+            texture: 'textures/blocks/chiseled_bookshelf_occupied'
+        },
+        placeholder_decorative_7: {
+            name: '佔位符',
+            texture: 'textures/ui/icon_none'
+        },
+        placeholder_decorative_8: {
+            name: '佔位符',
+            texture: 'textures/ui/icon_none'
+        },
+        placeholder_decorative_9: {
+            name: '佔位符',
+            texture: 'textures/ui/icon_none'
+        },
+        placeholder_decorative_10: {
+            name: '佔位符',
+            texture: 'textures/ui/icon_none'
+        },
+
+        // 生物頭顱系列 (6 + 1)
+        skeleton_skull: {
+            name: '骷髏頭顱',
+            id: 'minecraft:skeleton_skull',
+            price: 0,
+            texture: 'textures/blocks/structure_air'
+        },
+        wither_skeleton_skull: {
+            name: '凋零骷髏頭顱',
+            id: 'minecraft:wither_skeleton_skull',
+            price: 0,
+            texture: 'textures/blocks/structure_air'
+        },
+        zombie_head: {
+            name: '殭屍頭顱',
+            id: 'minecraft:zombie_head',
+            price: 0,
+            texture: 'textures/blocks/structure_air'
+        },
+        creeper_head: {
+            name: '苦力怕頭顱',
+            id: 'minecraft:creeper_head',
+            price: 0,
+            texture: 'textures/blocks/structure_air'
+        },
+        piglin_head: {
+            name: '豬布林頭顱',
+            id: 'minecraft:piglin_head',
+            price: 0,
+            texture: 'textures/blocks/structure_air'
+        },
+        dragon_head: {
+            name: '終界龍頭',
+            id: 'minecraft:dragon_head',
+            price: 0,
+            texture: 'textures/blocks/structure_air'
+        },
+        placeholder_decorative_11: {
+            name: '佔位符',
+            texture: 'textures/ui/icon_none'
+        },
     },
 
     plants: {
         title: "花草樹植",
         texture: 'textures/ui/icon_spring',
+
+        // 經典單格花卉 (7 + 6 + 1)
+        dandelion: {
+            name: '蒲公英',
+            id: 'minecraft:dandelion',
+            price: 0,
+            texture: 'textures/blocks/flower_dandelion'
+        },
+        poppy: {
+            name: '罌粟',
+            id: 'minecraft:poppy',
+            price: 0,
+            texture: 'textures/blocks/flower_rose'
+        },
+        blue_orchid: {
+            name: '藍色蘭花',
+            id: 'minecraft:blue_orchid',
+            price: 0,
+            texture: 'textures/blocks/flower_blue_orchid'
+        },
+        allium: {
+            name: '紫紅球花',
+            id: 'minecraft:allium',
+            price: 0,
+            texture: 'textures/blocks/flower_allium'
+        },
+        azure_bluet: {
+            name: '藍茜草',
+            id: 'minecraft:azure_bluet',
+            price: 0,
+            texture: 'textures/blocks/flower_houstonia'
+        },
+        red_tulip: {
+            name: '紅色鬱金香',
+            id: 'minecraft:red_tulip',
+            price: 0,
+            texture: 'textures/blocks/flower_tulip_red'
+        },
+        orange_tulip: {
+            name: '橙色鬱金香',
+            id: 'minecraft:orange_tulip',
+            price: 0,
+            texture: 'textures/blocks/flower_tulip_orange'
+        },
+        white_tulip: {
+            name: '白色鬱金香',
+            id: 'minecraft:white_tulip',
+            price: 0,
+            texture: 'textures/blocks/flower_tulip_white'
+        },
+        pink_tulip: {
+            name: '粉紅色鬱金香',
+            id: 'minecraft:pink_tulip',
+            price: 0,
+            texture: 'textures/blocks/flower_tulip_pink'
+        },
+        oxeye_daisy: {
+            name: '法國菊',
+            id: 'minecraft:oxeye_daisy',
+            price: 0,
+            texture: 'textures/blocks/flower_oxeye_daisy'
+        },
+        cornflower: {
+            name: '矢車菊',
+            id: 'minecraft:cornflower',
+            price: 0,
+            texture: 'textures/blocks/flower_cornflower'
+        },
+        lily_of_the_valley: {
+            name: '鈴蘭',
+            id: 'minecraft:lily_of_the_valley',
+            price: 0,
+            texture: 'textures/blocks/flower_lily_of_the_valley'
+        },
+        wither_rose: {
+            name: '凋零玫瑰',
+            id: 'minecraft:wither_rose',
+            price: 0,
+            texture: 'textures/blocks/flower_wither_rose'
+        },
+        placeholder_plants_1: {
+            name: '佔位符',
+            texture: 'textures/ui/icon_none'
+        },
+
+        // 高花與嗅探獸花卉 (6 + 1)
         sunflower: {
             name: '向日葵',
             id: 'minecraft:sunflower',
@@ -794,13 +1541,144 @@ export const shopItemsDict = {
             price: 0,
             texture: 'textures/blocks/double_plant_paeonia_top'
         },
+        torchflower: {
+            name: '火炬花',
+            id: 'minecraft:torchflower',
+            price: 0,
+            texture: 'textures/blocks/torchflower'
+        },
+        pitcher_plant: {
+            name: '豬籠草',
+            id: 'minecraft:pitcher_plant',
+            price: 0,
+            texture: 'textures/blocks/pitcher_crop_top_stage_4'
+        },
+        placeholder_plants_2: {
+            name: '佔位符',
+            texture: 'textures/ui/icon_none'
+        },
+
+        // 花瓣／眼眸花／新版花卉 (5 + 2)
         pink_petals: {
             name: '粉瓣花',
             id: 'minecraft:pink_petals',
             price: 0,
             texture: 'textures/blocks/pink_petals'
         },
+        wildflowers: {
+            name: '野花',
+            id: 'minecraft:wildflowers',
+            price: 0,
+            texture: 'textures/items/wildflowers'
+        },
+        cactus_flower: {
+            name: '仙人掌花',
+            id: 'minecraft:cactus_flower',
+            price: 0,
+            texture: 'textures/blocks/cactus_flower'
+        },
+        open_eyeblossom: {
+            name: '張開的眼眸花',
+            id: 'minecraft:open_eyeblossom',
+            price: 0,
+            texture: 'textures/blocks/eyeblossom_blooming'
+        },
+        closed_eyeblossom: {
+            name: '閉合的眼眸花',
+            id: 'minecraft:closed_eyeblossom',
+            price: 0,
+            texture: 'textures/blocks/eyeblossom_dormant'
+        },
+        placeholder_plants_3: {
+            name: '佔位符',
+            texture: 'textures/ui/icon_none'
+        },
+        placeholder_plants_4: {
+            name: '佔位符',
+            texture: 'textures/ui/icon_none'
+        },
 
+        // 草與蕨類 (5 + 2)
+        short_grass: {
+            name: '矮草',
+            id: 'minecraft:short_grass',
+            price: 0,
+            texture: 'textures/blocks/tallgrass_carried'
+        },
+        tall_grass: {
+            name: '高草',
+            id: 'minecraft:tall_grass',
+            price: 0,
+            texture: 'textures/blocks/double_plant_grass_carried'
+        },
+        fern: {
+            name: '蕨',
+            id: 'minecraft:fern',
+            price: 0,
+            texture: 'textures/blocks/fern_carried'
+        },
+        large_fern: {
+            name: '大型蕨類',
+            id: 'minecraft:large_fern',
+            price: 0,
+            texture: 'textures/blocks/double_plant_fern_carried'
+        },
+        deadbush: {
+            name: '枯灌木',
+            id: 'minecraft:deadbush',
+            price: 0,
+            texture: 'textures/blocks/deadbush'
+        },
+        placeholder_plants_5: {
+            name: '佔位符',
+            texture: 'textures/ui/icon_none'
+        },
+        placeholder_plants_6: {
+            name: '佔位符',
+            texture: 'textures/ui/icon_none'
+        },
+
+        // 灌木／落葉／枯草 (5 + 2)
+        bush: {
+            name: '灌木',
+            id: 'minecraft:bush',
+            price: 0,
+            texture: 'textures/blocks/bush'
+        },
+        firefly_bush: {
+            name: '螢火蟲灌木',
+            id: 'minecraft:firefly_bush',
+            price: 0,
+            texture: 'textures/items/firefly_bush'
+        },
+        leaf_litter: {
+            name: '落葉',
+            id: 'minecraft:leaf_litter',
+            price: 0,
+            texture: 'textures/items/leaf_litter'
+        },
+        short_dry_grass: {
+            name: '矮枯草',
+            id: 'minecraft:short_dry_grass',
+            price: 0,
+            texture: 'textures/blocks/short_dry_grass'
+        },
+        tall_dry_grass: {
+            name: '高枯草',
+            id: 'minecraft:tall_dry_grass',
+            price: 0,
+            texture: 'textures/blocks/tall_dry_grass'
+        },
+        placeholder_plants_7: {
+            name: '佔位符',
+            texture: 'textures/ui/icon_none'
+        },
+        placeholder_plants_8: {
+            name: '佔位符',
+            texture: 'textures/ui/icon_none'
+        },
+
+        // 樹苗與杜鵑叢 (7 + 4 + 3)
         oak_sapling: {
             name: '橡木樹苗',
             id: 'minecraft:oak_sapling',
@@ -837,17 +1715,17 @@ export const shopItemsDict = {
             price: 0,
             texture: 'textures/blocks/sapling_roofed_oak'
         },
-        cherry_sapling: {
-            name: '櫻花木樹苗',
-            id: 'minecraft:cherry_sapling',
-            price: 0,
-            texture: 'textures/blocks/cherry_sapling'
-        },
         mangrove_propagule: {
             name: '紅樹林木胎生苗',
             id: 'minecraft:mangrove_propagule',
             price: 0,
             texture: 'textures/blocks/mangrove_propagule'
+        },
+        cherry_sapling: {
+            name: '櫻花木樹苗',
+            id: 'minecraft:cherry_sapling',
+            price: 0,
+            texture: 'textures/blocks/cherry_sapling'
         },
         pale_oak_sapling: {
             name: '蒼白橡木樹苗',
@@ -867,7 +1745,20 @@ export const shopItemsDict = {
             price: 0,
             texture: 'textures/blocks/flowering_azalea_side'
         },
+        placeholder_plants_9: {
+            name: '佔位符',
+            texture: 'textures/ui/icon_none'
+        },
+        placeholder_plants_10: {
+            name: '佔位符',
+            texture: 'textures/ui/icon_none'
+        },
+        placeholder_plants_11: {
+            name: '佔位符',
+            texture: 'textures/ui/icon_none'
+        },
 
+        // 藤蔓與水生／竹蔗植物 (6 + 1)
         vine: {
             name: '藤蔓',
             id: 'minecraft:vine',
@@ -904,54 +1795,12 @@ export const shopItemsDict = {
             price: 0,
             texture: 'textures/items/kelp'
         },
-        wheat_seeds: {
-            name: '小麥種子',
-            id: 'minecraft:wheat_seeds',
-            price: 0,
-            texture: 'textures/items/seeds_wheat'
+        placeholder_plants_12: {
+            name: '佔位符',
+            texture: 'textures/ui/icon_none'
         },
-        wheat: {
-            name: '小麥',
-            id: 'minecraft:wheat',
-            price: 0,
-            texture: 'textures/items/wheat'
-        },
-        beetroot_seeds: {
-            name: '甜菜種子',
-            id: 'minecraft:beetroot_seeds',
-            price: 0,
-            texture: 'textures/items/seeds_beetroot'
-        },
-        beetroot: {
-            name: '甜菜根',
-            id: 'minecraft:beetroot',
-            price: 0,
-            texture: 'textures/items/beetroot'
-        },
-        pumpkin_seeds: {
-            name: '南瓜種子',
-            id: 'minecraft:pumpkin_seeds',
-            price: 0,
-            texture: 'textures/items/seeds_pumpkin'
-        },
-        melon_seeds: {
-            name: '西瓜種子',
-            id: 'minecraft:melon_seeds',
-            price: 0,
-            texture: 'textures/items/seeds_melon'
-        },
-        torchflower_seeds: {
-            name: '火炬花種子',
-            id: 'minecraft:torchflower_seeds',
-            price: 0,
-            texture: 'textures/items/torchflower_seeds'
-        },
-        pitcher_pod: {
-            name: '豬籠草豆莢',
-            id: 'minecraft:pitcher_pod',
-            price: 0,
-            texture: 'textures/items/pitcher_pod'
-        },
+
+        // 洞穴與蒼白植物 (6 + 1)
         glow_lichen: {
             name: '發光地衣',
             id: 'minecraft:glow_lichen',
@@ -988,6 +1837,94 @@ export const shopItemsDict = {
             price: 0,
             texture: 'textures/blocks/pale_hanging_moss_tip'
         },
+        placeholder_plants_13: {
+            name: '佔位符',
+            texture: 'textures/ui/icon_none'
+        },
+
+        // 種子與豆莢 (6 + 1)
+        wheat_seeds: {
+            name: '小麥種子',
+            id: 'minecraft:wheat_seeds',
+            price: 0,
+            texture: 'textures/items/seeds_wheat'
+        },
+        beetroot_seeds: {
+            name: '甜菜種子',
+            id: 'minecraft:beetroot_seeds',
+            price: 0,
+            texture: 'textures/items/seeds_beetroot'
+        },
+        pumpkin_seeds: {
+            name: '南瓜種子',
+            id: 'minecraft:pumpkin_seeds',
+            price: 0,
+            texture: 'textures/items/seeds_pumpkin'
+        },
+        melon_seeds: {
+            name: '西瓜種子',
+            id: 'minecraft:melon_seeds',
+            price: 0,
+            texture: 'textures/items/seeds_melon'
+        },
+        torchflower_seeds: {
+            name: '火炬花種子',
+            id: 'minecraft:torchflower_seeds',
+            price: 0,
+            texture: 'textures/items/torchflower_seeds'
+        },
+        pitcher_pod: {
+            name: '豬籠草豆莢',
+            id: 'minecraft:pitcher_pod',
+            price: 0,
+            texture: 'textures/items/pitcher_pod'
+        },
+        placeholder_plants_14: {
+            name: '佔位符',
+            texture: 'textures/ui/icon_none'
+        },
+
+        // 農作與蘑菇 (5 + 2)
+        wheat: {
+            name: '小麥',
+            id: 'minecraft:wheat',
+            price: 0,
+            texture: 'textures/items/wheat'
+        },
+        beetroot: {
+            name: '甜菜根',
+            id: 'minecraft:beetroot',
+            price: 0,
+            texture: 'textures/items/beetroot'
+        },
+        cocoa_beans: {
+            name: '可可豆',
+            id: 'minecraft:cocoa_beans',
+            price: 0,
+            texture: 'textures/blocks/cocoa_stage_2'
+        },
+        red_mushroom: {
+            name: '紅色蘑菇',
+            id: 'minecraft:red_mushroom',
+            price: 0,
+            texture: 'textures/blocks/mushroom_red'
+        },
+        brown_mushroom: {
+            name: '棕色蘑菇',
+            id: 'minecraft:brown_mushroom',
+            price: 0,
+            texture: 'textures/blocks/mushroom_brown'
+        },
+        placeholder_plants_15: {
+            name: '佔位符',
+            texture: 'textures/ui/icon_none'
+        },
+        placeholder_plants_16: {
+            name: '佔位符',
+            texture: 'textures/ui/icon_none'
+        },
+
+        // 地獄扭曲植物 (4 + 3)
         nether_sprouts: {
             name: '地獄芽',
             id: 'minecraft:nether_sprouts',
@@ -1012,6 +1949,20 @@ export const shopItemsDict = {
             price: 0,
             texture: 'textures/blocks/warped_fungus'
         },
+        placeholder_plants_17: {
+            name: '佔位符',
+            texture: 'textures/ui/icon_none'
+        },
+        placeholder_plants_18: {
+            name: '佔位符',
+            texture: 'textures/ui/icon_none'
+        },
+        placeholder_plants_19: {
+            name: '佔位符',
+            texture: 'textures/ui/icon_none'
+        },
+
+        // 地獄緋紅植物與疙瘩 (4 + 3)
         crimson_roots: {
             name: '緋紅蕈根',
             id: 'minecraft:crimson_roots',
@@ -1036,29 +1987,17 @@ export const shopItemsDict = {
             price: 0,
             texture: 'textures/blocks/nether_wart_stage_2'
         },
-        deadbush: {
-            name: '枯灌木',
-            id: 'minecraft:deadbush',
-            price: 0,
-            texture: 'textures/blocks/deadbush'
+        placeholder_plants_20: {
+            name: '佔位符',
+            texture: 'textures/ui/icon_none'
         },
-        red_mushroom: {
-            name: '紅色蘑菇',
-            id: 'minecraft:red_mushroom',
-            price: 0,
-            texture: 'textures/blocks/mushroom_red'
+        placeholder_plants_21: {
+            name: '佔位符',
+            texture: 'textures/ui/icon_none'
         },
-        brown_mushroom: {
-            name: '棕色蘑菇',
-            id: 'minecraft:brown_mushroom',
-            price: 0,
-            texture: 'textures/blocks/mushroom_brown'
-        },
-        cocoa_beans: {
-            name: '可可豆',
-            id: 'minecraft:cocoa_beans',
-            price: 0,
-            texture: 'textures/blocks/cocoa_stage_2'
+        placeholder_plants_22: {
+            name: '佔位符',
+            texture: 'textures/ui/icon_none'
         },
     },
 
@@ -2086,18 +3025,8 @@ export const shopItemsDict = {
     mob_drops: {
         title: '生物掉落物',
         texture: 'textures/ui/icon_none',
-        bone: {
-            name: '骨頭',
-            id: 'minecraft:bone',
-            price: 0,
-            texture: 'textures/items/bone'
-        },
-        trip_wire: {
-            name: '線',
-            id: 'minecraft:trip_wire',
-            price: 0,
-            texture: 'textures/items/string'
-        },
+
+        // 動物與日常產物 (7)
         feather: {
             name: '羽毛',
             id: 'minecraft:feather',
@@ -2116,6 +3045,32 @@ export const shopItemsDict = {
             price: 0,
             texture: 'textures/items/rabbit_hide'
         },
+        rabbit_foot: {
+            name: '兔子腳',
+            id: 'minecraft:rabbit_foot',
+            price: 0,
+            texture: 'textures/items/rabbit_foot'
+        },
+        egg: {
+            name: '雞蛋',
+            id: 'minecraft:egg',
+            price: 0,
+            texture: 'textures/items/egg'
+        },
+        honeycomb: {
+            name: '蜂巢',
+            id: 'minecraft:honeycomb',
+            price: 0,
+            texture: 'textures/items/honeycomb'
+        },
+        armadillo_scute: {
+            name: '犰狳鱗甲',
+            id: 'minecraft:armadillo_scute',
+            price: 0,
+            texture: 'textures/items/armadillo_scute'
+        },
+
+        // 海洋生物掉落物 (6 + 1)
         ink_sac: {
             name: '墨囊',
             id: 'minecraft:ink_sac',
@@ -2126,7 +3081,7 @@ export const shopItemsDict = {
             name: '螢光墨囊',
             id: 'minecraft:glow_ink_sac',
             price: 0,
-            texture: 'textures/blocks/structure_air'
+            texture: 'textures/items/dye_powder_glow'
         },
         turtle_scute: {
             name: '海龜鱗甲',
@@ -2134,11 +3089,59 @@ export const shopItemsDict = {
             price: 0,
             texture: 'textures/items/turtle_shell_piece'
         },
-        armadillo_scute: {
-            name: '犰狳鱗甲',
-            id: 'minecraft:armadillo_scute',
+        nautilus_shell: {
+            name: '鸚鵡螺殼',
+            id: 'minecraft:nautilus_shell',
             price: 0,
-            texture: 'textures/items/armadillo_scute'
+            texture: 'textures/items/nautilus'
+        },
+        prismarine_shard: {
+            name: '海磷碎片',
+            id: 'minecraft:prismarine_shard',
+            price: 0,
+            texture: 'textures/items/prismarine_shard'
+        },
+        prismarine_crystals: {
+            name: '海磷晶體',
+            id: 'minecraft:prismarine_crystals',
+            price: 0,
+            texture: 'textures/items/prismarine_crystals'
+        },
+        placeholder_mob_drops_1: {
+            name: '佔位符',
+            texture: 'textures/ui/icon_none'
+        },
+
+        // 主世界敵對怪物掉落物 (7)
+        rotten_flesh: {
+            name: '腐肉',
+            id: 'minecraft:rotten_flesh',
+            price: 0,
+            texture: 'textures/items/rotten_flesh'
+        },
+        bone: {
+            name: '骨頭',
+            id: 'minecraft:bone',
+            price: 0,
+            texture: 'textures/items/bone'
+        },
+        string: {
+            name: '線',
+            id: 'minecraft:string',
+            price: 0,
+            texture: 'textures/items/string'
+        },
+        spider_eye: {
+            name: '蜘蛛眼',
+            id: 'minecraft:spider_eye',
+            price: 0,
+            texture: 'textures/items/spider_eye'
+        },
+        gunpowder: {
+            name: '火藥',
+            id: 'minecraft:gunpowder',
+            price: 0,
+            texture: 'textures/items/gunpowder'
         },
         slime_ball: {
             name: '史萊姆球',
@@ -2146,17 +3149,37 @@ export const shopItemsDict = {
             price: 0,
             texture: 'textures/items/slimeball'
         },
-        nautilus_shell: {
-            name: '鸚鵡螺殼',
-            id: 'minecraft:nautilus_shell',
+        phantom_membrane: {
+            name: '夜魅皮膜',
+            id: 'minecraft:phantom_membrane',
             price: 0,
-            texture: 'textures/blocks/structure_air'
+            texture: 'textures/items/phantom_membrane'
         },
+
+        // 地獄／終界／試煉掉落物 (6 + 1)
         blaze_rod: {
             name: '烈焰桿',
             id: 'minecraft:blaze_rod',
             price: 0,
             texture: 'textures/items/blaze_rod'
+        },
+        ghast_tear: {
+            name: '地獄幽靈之淚',
+            id: 'minecraft:ghast_tear',
+            price: 0,
+            texture: 'textures/items/ghast_tear'
+        },
+        magma_cream: {
+            name: '岩漿球',
+            id: 'minecraft:magma_cream',
+            price: 0,
+            texture: 'textures/items/magma_cream'
+        },
+        ender_pearl: {
+            name: '終界珍珠',
+            id: 'minecraft:ender_pearl',
+            price: 0,
+            texture: 'textures/items/ender_pearl'
         },
         shulker_shell: {
             name: '界伏殼',
@@ -2164,17 +3187,23 @@ export const shopItemsDict = {
             price: 0,
             texture: 'textures/items/shulker_shell'
         },
-        phantom_membrane: {
-            name: '夜魅皮膜',
-            id: 'minecraft:phantom_membrane',
+        breeze_rod: {
+            name: '旋風桿',
+            id: 'minecraft:breeze_rod',
             price: 0,
-            texture: 'textures/items/phantom_membrane'
-        }
+            texture: 'textures/items/breeze_rod'
+        },
+        placeholder_mob_drops_2: {
+            name: '佔位符',
+            texture: 'textures/ui/icon_none'
+        },
     },
 
     foods: {
         title: '食物',
         texture: 'textures/items/bread',
+
+        // 根莖與農作 (5 + 2)
         carrot: {
             name: '胡蘿蔔',
             id: 'minecraft:carrot',
@@ -2193,12 +3222,6 @@ export const shopItemsDict = {
             price: 0,
             texture: 'textures/items/potato_baked'
         },
-        melon_slice: {
-            name: '西瓜片',
-            id: 'minecraft:melon_slice',
-            price: 0,
-            texture: 'textures/items/melon'
-        },
         dried_kelp: {
             name: '海帶乾',
             id: 'minecraft:dried_kelp',
@@ -2211,11 +3234,27 @@ export const shopItemsDict = {
             price: 0,
             texture: 'textures/items/chorus_fruit'
         },
+        placeholder_foods_1: {
+            name: '佔位符',
+            texture: 'textures/ui/icon_none'
+        },
+        placeholder_foods_2: {
+            name: '佔位符',
+            texture: 'textures/ui/icon_none'
+        },
+
+        // 水果與莓果 (4 + 3)
         apple: {
             name: '蘋果',
             id: 'minecraft:apple',
             price: 0,
             texture: 'textures/items/apple'
+        },
+        melon_slice: {
+            name: '西瓜片',
+            id: 'minecraft:melon_slice',
+            price: 0,
+            texture: 'textures/items/melon'
         },
         sweet_berries: {
             name: '甜莓',
@@ -2229,6 +3268,20 @@ export const shopItemsDict = {
             price: 0,
             texture: 'textures/items/glow_berries'
         },
+        placeholder_foods_3: {
+            name: '佔位符',
+            texture: 'textures/ui/icon_none'
+        },
+        placeholder_foods_4: {
+            name: '佔位符',
+            texture: 'textures/ui/icon_none'
+        },
+        placeholder_foods_5: {
+            name: '佔位符',
+            texture: 'textures/ui/icon_none'
+        },
+
+        // 烘焙與甜點 (4 + 3)
         bread: {
             name: '麵包',
             id: 'minecraft:bread',
@@ -2247,65 +3300,37 @@ export const shopItemsDict = {
             price: 0,
             texture: 'textures/items/pumpkin_pie'
         },
-        beef: {
-            name: '生牛肉',
-            id: 'minecraft:beef',
+        cake: {
+            name: '蛋糕',
+            id: 'minecraft:cake',
             price: 0,
-            texture: 'textures/items/beef_raw'
+            texture: 'textures/items/cake'
         },
-        cooked_beef: {
-            name: '牛排',
-            id: 'minecraft:cooked_beef',
-            price: 0,
-            texture: 'textures/items/beef_cooked'
+        placeholder_foods_6: {
+            name: '佔位符',
+            texture: 'textures/ui/icon_none'
         },
-        porkchop: {
-            name: '生豬肉',
-            id: 'minecraft:porkchop',
-            price: 0,
-            texture: 'textures/items/porkchop_raw'
+        placeholder_foods_7: {
+            name: '佔位符',
+            texture: 'textures/ui/icon_none'
         },
-        cooked_porkchop: {
-            name: '豬排',
-            id: 'minecraft:cooked_porkchop',
-            price: 0,
-            texture: 'textures/items/porkchop_cooked'
+        placeholder_foods_8: {
+            name: '佔位符',
+            texture: 'textures/ui/icon_none'
         },
-        mutton: {
-            name: '生羊肉',
-            id: 'minecraft:mutton',
+
+        // 湯品與飲品 (4 + 3)
+        mushroom_stew: {
+            name: '蘑菇湯',
+            id: 'minecraft:mushroom_stew',
             price: 0,
-            texture: 'textures/items/mutton_raw'
+            texture: 'textures/items/mushroom_stew'
         },
-        cooked_mutton: {
-            name: '羊排',
-            id: 'minecraft:cooked_mutton',
+        beetroot_soup: {
+            name: '甜菜湯',
+            id: 'minecraft:beetroot_soup',
             price: 0,
-            texture: 'textures/items/mutton_cooked'
-        },
-        chicken: {
-            name: '生雞肉',
-            id: 'minecraft:chicken',
-            price: 0,
-            texture: 'textures/items/chicken_raw'
-        },
-        cooked_chicken: {
-            name: '烤雞',
-            id: 'minecraft:cooked_chicken',
-            price: 0,
-            texture: 'textures/items/chicken_cooked'
-        },
-        rabbit: {
-            name: '生兔肉',
-            id: 'minecraft:rabbit',
-            price: 0,
-            texture: 'textures/items/rabbit_raw'
-        },
-        cooked_rabbit: {
-            name: '烤兔肉',
-            id: 'minecraft:cooked_rabbit',
-            price: 0,
-            texture: 'textures/items/rabbit_cooked'
+            texture: 'textures/items/beetroot_soup'
         },
         rabbit_stew: {
             name: '兔肉湯',
@@ -2313,6 +3338,106 @@ export const shopItemsDict = {
             price: 0,
             texture: 'textures/items/rabbit_stew'
         },
+        honey_bottle: {
+            name: '蜂蜜瓶',
+            id: 'minecraft:honey_bottle',
+            price: 0,
+            texture: 'textures/items/honey_bottle'
+        },
+        placeholder_foods_9: {
+            name: '佔位符',
+            texture: 'textures/ui/icon_none'
+        },
+        placeholder_foods_10: {
+            name: '佔位符',
+            texture: 'textures/ui/icon_none'
+        },
+        placeholder_foods_11: {
+            name: '佔位符',
+            texture: 'textures/ui/icon_none'
+        },
+
+        // 生肉類 (5 + 2)
+        beef: {
+            name: '生牛肉',
+            id: 'minecraft:beef',
+            price: 0,
+            texture: 'textures/items/beef_raw'
+        },
+        porkchop: {
+            name: '生豬肉',
+            id: 'minecraft:porkchop',
+            price: 0,
+            texture: 'textures/items/porkchop_raw'
+        },
+        mutton: {
+            name: '生羊肉',
+            id: 'minecraft:mutton',
+            price: 0,
+            texture: 'textures/items/mutton_raw'
+        },
+        chicken: {
+            name: '生雞肉',
+            id: 'minecraft:chicken',
+            price: 0,
+            texture: 'textures/items/chicken_raw'
+        },
+        rabbit: {
+            name: '生兔肉',
+            id: 'minecraft:rabbit',
+            price: 0,
+            texture: 'textures/items/rabbit_raw'
+        },
+        placeholder_foods_12: {
+            name: '佔位符',
+            texture: 'textures/ui/icon_none'
+        },
+        placeholder_foods_13: {
+            name: '佔位符',
+            texture: 'textures/ui/icon_none'
+        },
+
+        // 熟肉類 (5 + 2)
+        cooked_beef: {
+            name: '牛排',
+            id: 'minecraft:cooked_beef',
+            price: 0,
+            texture: 'textures/items/beef_cooked'
+        },
+        cooked_porkchop: {
+            name: '豬排',
+            id: 'minecraft:cooked_porkchop',
+            price: 0,
+            texture: 'textures/items/porkchop_cooked'
+        },
+        cooked_mutton: {
+            name: '羊排',
+            id: 'minecraft:cooked_mutton',
+            price: 0,
+            texture: 'textures/items/mutton_cooked'
+        },
+        cooked_chicken: {
+            name: '烤雞',
+            id: 'minecraft:cooked_chicken',
+            price: 0,
+            texture: 'textures/items/chicken_cooked'
+        },
+        cooked_rabbit: {
+            name: '烤兔肉',
+            id: 'minecraft:cooked_rabbit',
+            price: 0,
+            texture: 'textures/items/rabbit_cooked'
+        },
+        placeholder_foods_14: {
+            name: '佔位符',
+            texture: 'textures/ui/icon_none'
+        },
+        placeholder_foods_15: {
+            name: '佔位符',
+            texture: 'textures/ui/icon_none'
+        },
+
+        // 魚類 (6 + 1)
         cod: {
             name: '生鱈魚',
             id: 'minecraft:cod',
@@ -2336,6 +3461,22 @@ export const shopItemsDict = {
             id: 'minecraft:cooked_salmon',
             price: 0,
             texture: 'textures/items/fish_salmon_cooked'
+        },
+        tropical_fish: {
+            name: '熱帶魚',
+            id: 'minecraft:tropical_fish',
+            price: 0,
+            texture: 'textures/items/fish_clownfish_raw'
+        },
+        pufferfish: {
+            name: '河豚',
+            id: 'minecraft:pufferfish',
+            price: 0,
+            texture: 'textures/items/fish_pufferfish_raw'
+        },
+        placeholder_foods_16: {
+            name: '佔位符',
+            texture: 'textures/ui/icon_none'
         },
     },
 
