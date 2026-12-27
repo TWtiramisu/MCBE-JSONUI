@@ -10,7 +10,9 @@ const SHOP_CATEGORIES = func.getItemObject(shopItemsDict).map((category) => ({
     isRare: category === shopItemsDict.rares,
     items: func.getItemObject(category).map((item) => ({
         item,
-        priceLabel: item.name === '佔位符' ? '' : `§e${func.formatPrice(item.price)}`,
+        priceLabel: item.name === '佔位符'
+            ? ''
+            : `§e${func.formatPrice(item.price)}\n§f${item.name}`,
         texture: item.name === '佔位符' ? '' : item.texture
     }))
 }));

@@ -195,7 +195,8 @@ function open_payForm(player, targetName) {
         .textField(
             `§r收款人 §f${targetName}\n§r持有 §g$${currentMoney}`,
             `請輸入轉帳金額（整數，至少 $10）`
-        );
+        )
+        .submitButton(`§f下一步`);
 
     payForm.show(player).then(r => {
         if (r.canceled) {

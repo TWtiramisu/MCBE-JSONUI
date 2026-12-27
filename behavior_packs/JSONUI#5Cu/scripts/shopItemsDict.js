@@ -474,6 +474,90 @@ export const shopItemsDict = {
             name: '佔位符',
             texture: 'textures/ui/icon_none'
         },
+
+        // 硃砂與硫磺加工系列 (6 + 1)
+        polished_cinnabar: {
+            name: '拋光硃砂',
+            id: 'minecraft:polished_cinnabar',
+            price: 0,
+            texture: 'textures/blocks/polished_cinnabar'
+        },
+        cinnabar_bricks: {
+            name: '硃砂磚',
+            id: 'minecraft:cinnabar_bricks',
+            price: 0,
+            texture: 'textures/blocks/cinnabar_bricks'
+        },
+        chiseled_cinnabar: {
+            name: '浮雕硃砂',
+            id: 'minecraft:chiseled_cinnabar',
+            price: 0,
+            texture: 'textures/blocks/chiseled_cinnabar'
+        },
+        polished_sulfur: {
+            name: '拋光硫磺',
+            id: 'minecraft:polished_sulfur',
+            price: 0,
+            texture: 'textures/blocks/polished_sulfur'
+        },
+        sulfur_bricks: {
+            name: '硫磺磚',
+            id: 'minecraft:sulfur_bricks',
+            price: 0,
+            texture: 'textures/blocks/sulfur_bricks'
+        },
+        chiseled_sulfur: {
+            name: '浮雕硫磺',
+            id: 'minecraft:chiseled_sulfur',
+            price: 0,
+            texture: 'textures/blocks/chiseled_sulfur'
+        },
+        placeholder_buildings_29: {
+            name: '佔位符',
+            texture: 'textures/ui/icon_none'
+        },
+
+        // 方解石與冰雪建築系列 (6 + 1)
+        polished_calcite: {
+            name: '拋光方解石',
+            id: 'minecraft:polished_calcite',
+            price: 0,
+            texture: 'textures/blocks/polished_calcite'
+        },
+        polished_calcite_bricks: {
+            name: '拋光方解石磚',
+            id: 'minecraft:polished_calcite_bricks',
+            price: 0,
+            texture: 'textures/blocks/polished_calcite_bricks'
+        },
+        calcite_pillar: {
+            name: '方解石柱',
+            id: 'minecraft:calcite_pillar',
+            price: 0,
+            texture: 'textures/blocks/calcite_pillar_side'
+        },
+        packed_ice_bricks: {
+            name: '積冰磚',
+            id: 'minecraft:packed_ice_bricks',
+            price: 0,
+            texture: 'textures/blocks/packed_ice_bricks'
+        },
+        chiseled_packed_ice: {
+            name: '浮雕積冰',
+            id: 'minecraft:chiseled_packed_ice',
+            price: 0,
+            texture: 'textures/blocks/chiseled_packed_ice'
+        },
+        snow_bricks: {
+            name: '雪磚',
+            id: 'minecraft:snow_bricks',
+            price: 0,
+            texture: 'textures/blocks/snow_bricks'
+        },
+        placeholder_buildings_30: {
+            name: '佔位符',
+            texture: 'textures/ui/icon_none'
+        },
     },
 
     natural: {
@@ -600,13 +684,13 @@ export const shopItemsDict = {
             texture: 'textures/blocks/stripped_dark_oak_log'
         },
         stripped_mangrove_log: {
-            name: '剝皮紅樹林木原木',
+            name: '剝皮紅樹林木',
             id: 'minecraft:stripped_mangrove_log',
             price: 0,
             texture: 'textures/blocks/stripped_mangrove_log_side'
         },
         stripped_cherry_log: {
-            name: '剝皮櫻花木原木',
+            name: '剝皮櫻花原木',
             id: 'minecraft:stripped_cherry_log',
             price: 0,
             texture: 'textures/blocks/stripped_cherry_log_side'
@@ -806,6 +890,42 @@ export const shopItemsDict = {
             texture: 'textures/ui/icon_none'
         },
 
+        // 硃砂與硫磺 (3 + 4)
+        cinnabar: {
+            name: '硃砂',
+            id: 'minecraft:cinnabar',
+            price: 0,
+            texture: 'textures/blocks/cinnabar'
+        },
+        sulfur: {
+            name: '硫磺',
+            id: 'minecraft:sulfur',
+            price: 0,
+            texture: 'textures/blocks/sulfur'
+        },
+        potent_sulfur: {
+            name: '烈性硫磺',
+            id: 'minecraft:potent_sulfur',
+            price: 0,
+            texture: 'textures/blocks/potent_sulfur'
+        },
+        placeholder_natural_20: {
+            name: '佔位符',
+            texture: 'textures/ui/icon_none'
+        },
+        placeholder_natural_21: {
+            name: '佔位符',
+            texture: 'textures/ui/icon_none'
+        },
+        placeholder_natural_22: {
+            name: '佔位符',
+            texture: 'textures/ui/icon_none'
+        },
+        placeholder_natural_23: {
+            name: '佔位符',
+            texture: 'textures/ui/icon_none'
+        },
+
         // 地獄與終界岩石 (6 + 1)
         basalt: {
             name: '玄武岩',
@@ -974,7 +1094,7 @@ export const shopItemsDict = {
             texture: 'textures/blocks/mangrove_roots_side'
         },
         muddy_mangrove_roots: {
-            name: '泥濘紅樹林木根',
+            name: '泥濘紅樹林根',
             id: 'minecraft:muddy_mangrove_roots',
             price: 0,
             texture: 'textures/blocks/muddy_mangrove_roots_side'
@@ -1056,10 +1176,16 @@ export const shopItemsDict = {
             texture: 'textures/blocks/mushroom_block_skin_stem'
         },
 
-        // 冰雪系列 (4 + 3)
+        // 冰雪系列 (6 + 1)
         snow: {
             name: '雪塊',
             id: 'minecraft:snow',
+            price: 0,
+            texture: 'textures/blocks/snow'
+        },
+        snow_layer: {
+            name: '雪',
+            id: 'minecraft:snow_layer',
             price: 0,
             texture: 'textures/blocks/snow'
         },
@@ -1068,6 +1194,12 @@ export const shopItemsDict = {
             id: 'minecraft:ice',
             price: 0,
             texture: 'textures/blocks/ice'
+        },
+        brittle_ice: {
+            name: '脆冰',
+            id: 'minecraft:brittle_ice',
+            price: 0,
+            texture: 'textures/blocks/brittle_ice_0'
         },
         packed_ice: {
             name: '冰磚',
@@ -1085,16 +1217,8 @@ export const shopItemsDict = {
             name: '佔位符',
             texture: 'textures/ui/icon_none'
         },
-        placeholder_natural_18: {
-            name: '佔位符',
-            texture: 'textures/ui/icon_none'
-        },
-        placeholder_natural_19: {
-            name: '佔位符',
-            texture: 'textures/ui/icon_none'
-        },
 
-        // 農作與生態特殊方塊 (6 + 1)
+        // 農作與生態特殊方塊 (5 + 2)
         cactus: {
             name: '仙人掌',
             id: 'minecraft:cactus',
@@ -1125,13 +1249,11 @@ export const shopItemsDict = {
             price: 0,
             texture: 'textures/blocks/chorus_flower'
         },
-        creaking_heart: {
-            name: '嘎枝之心',
-            id: 'minecraft:creaking_heart',
-            price: 0,
-            texture: 'textures/blocks/creaking_heart_side_active'
+        placeholder_natural_18: {
+            name: '佔位符',
+            texture: 'textures/ui/icon_none'
         },
-        placeholder_natural_20: {
+        placeholder_natural_19: {
             name: '佔位符',
             texture: 'textures/ui/icon_none'
         },
@@ -1265,7 +1387,7 @@ export const shopItemsDict = {
             texture: 'textures/ui/icon_none'
         },
 
-        // 洞穴與特殊裝飾 (7)
+        // 紫水晶芽與洞穴尖錐 (7)
         amethyst_cluster: {
             name: '紫水晶晶簇',
             id: 'minecraft:amethyst_cluster',
@@ -1296,6 +1418,26 @@ export const shopItemsDict = {
             price: 0,
             texture: 'textures/blocks/pointed_dripstone_up_tip'
         },
+        icicle: {
+            name: '冰錐',
+            id: 'minecraft:icicle',
+            price: 0,
+            texture: 'textures/items/icicle'
+        },
+        sulfur_spike: {
+            name: '硫磺尖錐',
+            id: 'minecraft:sulfur_spike',
+            price: 0,
+            texture: 'textures/blocks/sulfur_spike_up_tip'
+        },
+
+        // 特殊裝飾 (3 + 4)
+        ice_crystal: {
+            name: '冰晶',
+            id: 'minecraft:ice_crystal',
+            price: 0,
+            texture: 'textures/items/ice_crystal'
+        },
         sponge: {
             name: '乾海綿',
             id: 'minecraft:sponge',
@@ -1307,6 +1449,22 @@ export const shopItemsDict = {
             id: 'minecraft:web',
             price: 0,
             texture: 'textures/blocks/web'
+        },
+        placeholder_decorative_5: {
+            name: '佔位符',
+            texture: 'textures/ui/icon_none'
+        },
+        placeholder_decorative_6: {
+            name: '佔位符',
+            texture: 'textures/ui/icon_none'
+        },
+        placeholder_decorative_7: {
+            name: '佔位符',
+            texture: 'textures/ui/icon_none'
+        },
+        placeholder_decorative_8: {
+            name: '佔位符',
+            texture: 'textures/ui/icon_none'
         },
 
         // 室內裝飾原件 (5 + 2)
@@ -1340,11 +1498,11 @@ export const shopItemsDict = {
             price: 0,
             texture: 'textures/blocks/lightning_rod'
         },
-        placeholder_decorative_5: {
+        placeholder_decorative_9: {
             name: '佔位符',
             texture: 'textures/ui/icon_none'
         },
-        placeholder_decorative_6: {
+        placeholder_decorative_10: {
             name: '佔位符',
             texture: 'textures/ui/icon_none'
         },
@@ -1368,19 +1526,19 @@ export const shopItemsDict = {
             price: 0,
             texture: 'textures/blocks/chiseled_bookshelf_occupied'
         },
-        placeholder_decorative_7: {
+        placeholder_decorative_11: {
             name: '佔位符',
             texture: 'textures/ui/icon_none'
         },
-        placeholder_decorative_8: {
+        placeholder_decorative_12: {
             name: '佔位符',
             texture: 'textures/ui/icon_none'
         },
-        placeholder_decorative_9: {
+        placeholder_decorative_13: {
             name: '佔位符',
             texture: 'textures/ui/icon_none'
         },
-        placeholder_decorative_10: {
+        placeholder_decorative_14: {
             name: '佔位符',
             texture: 'textures/ui/icon_none'
         },
@@ -1422,7 +1580,7 @@ export const shopItemsDict = {
             price: 0,
             texture: 'textures/blocks/structure_air'
         },
-        placeholder_decorative_11: {
+        placeholder_decorative_17: {
             name: '佔位符',
             texture: 'textures/ui/icon_none'
         },
@@ -1652,7 +1810,7 @@ export const shopItemsDict = {
             texture: 'textures/items/firefly_bush'
         },
         leaf_litter: {
-            name: '落葉',
+            name: '枯葉',
             id: 'minecraft:leaf_litter',
             price: 0,
             texture: 'textures/items/leaf_litter'
@@ -1716,7 +1874,7 @@ export const shopItemsDict = {
             texture: 'textures/blocks/sapling_roofed_oak'
         },
         mangrove_propagule: {
-            name: '紅樹林木胎生苗',
+            name: '紅樹林胎生苗',
             id: 'minecraft:mangrove_propagule',
             price: 0,
             texture: 'textures/blocks/mangrove_propagule'
@@ -2003,7 +2161,7 @@ export const shopItemsDict = {
 
     corals: {
         title: "珊瑚系列",
-        texture: 'textures/ui/icon_none',
+        texture: 'textures/blocks/coral_fan_pink',
         tube_coral_block: {
             name: '管珊瑚方塊',
             id: 'minecraft:tube_coral_block',
@@ -2923,7 +3081,7 @@ export const shopItemsDict = {
 
     dyes: {
         title: "染料系列",
-        texture: 'textures/ui/color_picker',
+        texture: 'textures/items/dye_powder_cyan',
         white_dye: {
             name: '白色染料',
             id: 'minecraft:white_dye',
@@ -3024,7 +3182,7 @@ export const shopItemsDict = {
 
     mob_drops: {
         title: '生物掉落物',
-        texture: 'textures/ui/icon_none',
+        texture: 'textures/items/bone',
 
         // 動物與日常產物 (7)
         feather: {
@@ -3156,7 +3314,7 @@ export const shopItemsDict = {
             texture: 'textures/items/phantom_membrane'
         },
 
-        // 地獄／終界／試煉掉落物 (6 + 1)
+        // 地獄／終界／試煉掉落物 (5 + 2)
         blaze_rod: {
             name: '烈焰桿',
             id: 'minecraft:blaze_rod',
@@ -3175,12 +3333,6 @@ export const shopItemsDict = {
             price: 0,
             texture: 'textures/items/magma_cream'
         },
-        ender_pearl: {
-            name: '終界珍珠',
-            id: 'minecraft:ender_pearl',
-            price: 0,
-            texture: 'textures/items/ender_pearl'
-        },
         shulker_shell: {
             name: '界伏殼',
             id: 'minecraft:shulker_shell',
@@ -3194,6 +3346,10 @@ export const shopItemsDict = {
             texture: 'textures/items/breeze_rod'
         },
         placeholder_mob_drops_2: {
+            name: '佔位符',
+            texture: 'textures/ui/icon_none'
+        },
+        placeholder_mob_drops_3: {
             name: '佔位符',
             texture: 'textures/ui/icon_none'
         },
@@ -3475,6 +3631,373 @@ export const shopItemsDict = {
             texture: 'textures/items/fish_pufferfish_raw'
         },
         placeholder_foods_16: {
+            name: '佔位符',
+            texture: 'textures/ui/icon_none'
+        },
+    },
+
+    templates: {
+        title: '範本系列',
+        texture: 'textures/items/netherite_upgrade_smithing_template',
+
+        // 旗幟圖案 (7 + 3 + 4)
+        flower_banner_pattern: {
+            name: '花朵旗幟圖案',
+            id: 'minecraft:flower_banner_pattern',
+            price: 0,
+            texture: 'textures/items/flower_banner_pattern'
+        },
+        creeper_banner_pattern: {
+            name: '苦力怕旗幟圖案',
+            id: 'minecraft:creeper_banner_pattern',
+            price: 0,
+            texture: 'textures/items/creeper_banner_pattern'
+        },
+        skull_banner_pattern: {
+            name: '骷髏旗幟圖案',
+            id: 'minecraft:skull_banner_pattern',
+            price: 0,
+            texture: 'textures/items/skull_banner_pattern'
+        },
+        mojang_banner_pattern: {
+            name: 'Mojang旗幟圖案',
+            id: 'minecraft:mojang_banner_pattern',
+            price: 0,
+            texture: 'textures/items/mojang_banner_pattern'
+        },
+        globe_banner_pattern: {
+            name: '地球旗幟圖案',
+            id: 'minecraft:globe_banner_pattern',
+            price: 0,
+            texture: 'textures/items/globe_banner_pattern'
+        },
+        piglin_banner_pattern: {
+            name: '豬鼻旗幟圖案',
+            id: 'minecraft:piglin_banner_pattern',
+            price: 0,
+            texture: 'textures/items/piglin_banner_pattern'
+        },
+        flow_banner_pattern: {
+            name: '渦流旗幟圖案',
+            id: 'minecraft:flow_banner_pattern',
+            price: 0,
+            texture: 'textures/items/flow_banner_pattern'
+        },
+        guster_banner_pattern: {
+            name: '狂風旗幟圖案',
+            id: 'minecraft:guster_banner_pattern',
+            price: 0,
+            texture: 'textures/items/guster_banner_pattern'
+        },
+        field_masoned_banner_pattern: {
+            name: '磚牆旗幟圖案',
+            id: 'minecraft:field_masoned_banner_pattern',
+            price: 0,
+            texture: 'textures/items/field_masoned_banner_pattern'
+        },
+        bordure_indented_banner_pattern: {
+            name: '鋸齒旗幟圖案',
+            id: 'minecraft:bordure_indented_banner_pattern',
+            price: 0,
+            texture: 'textures/items/bordure_indented_banner_pattern'
+        },
+        placeholder_templates_1: {
+            name: '佔位符',
+            texture: 'textures/ui/icon_none'
+        },
+        placeholder_templates_2: {
+            name: '佔位符',
+            texture: 'textures/ui/icon_none'
+        },
+        placeholder_templates_3: {
+            name: '佔位符',
+            texture: 'textures/ui/icon_none'
+        },
+        placeholder_templates_4: {
+            name: '佔位符',
+            texture: 'textures/ui/icon_none'
+        },
+
+        // 陶器碎片 (7 + 7 + 7 + 2 + 5)
+        angler_pottery_sherd: {
+            name: '垂釣陶器碎片',
+            id: 'minecraft:angler_pottery_sherd',
+            price: 0,
+            texture: 'textures/items/angler_pottery_sherd'
+        },
+        archer_pottery_sherd: {
+            name: '弓箭陶器碎片',
+            id: 'minecraft:archer_pottery_sherd',
+            price: 0,
+            texture: 'textures/items/archer_pottery_sherd'
+        },
+        arms_up_pottery_sherd: {
+            name: '人形陶器碎片',
+            id: 'minecraft:arms_up_pottery_sherd',
+            price: 0,
+            texture: 'textures/items/arms_up_pottery_sherd'
+        },
+        blade_pottery_sherd: {
+            name: '利刃陶器碎片',
+            id: 'minecraft:blade_pottery_sherd',
+            price: 0,
+            texture: 'textures/items/blade_pottery_sherd'
+        },
+        brewer_pottery_sherd: {
+            name: '釀造陶器碎片',
+            id: 'minecraft:brewer_pottery_sherd',
+            price: 0,
+            texture: 'textures/items/brewer_pottery_sherd'
+        },
+        burn_pottery_sherd: {
+            name: '烈焰陶器碎片',
+            id: 'minecraft:burn_pottery_sherd',
+            price: 0,
+            texture: 'textures/items/burn_pottery_sherd'
+        },
+        danger_pottery_sherd: {
+            name: '危機陶器碎片',
+            id: 'minecraft:danger_pottery_sherd',
+            price: 0,
+            texture: 'textures/items/danger_pottery_sherd'
+        },
+        explorer_pottery_sherd: {
+            name: '探險陶器碎片',
+            id: 'minecraft:explorer_pottery_sherd',
+            price: 0,
+            texture: 'textures/items/explorer_pottery_sherd'
+        },
+        flow_pottery_sherd: {
+            name: '渦流陶器碎片',
+            id: 'minecraft:flow_pottery_sherd',
+            price: 0,
+            texture: 'textures/items/flow_pottery_sherd'
+        },
+        friend_pottery_sherd: {
+            name: '摯友陶器碎片',
+            id: 'minecraft:friend_pottery_sherd',
+            price: 0,
+            texture: 'textures/items/friend_pottery_sherd'
+        },
+        guster_pottery_sherd: {
+            name: '狂風陶器碎片',
+            id: 'minecraft:guster_pottery_sherd',
+            price: 0,
+            texture: 'textures/items/guster_pottery_sherd'
+        },
+        heart_pottery_sherd: {
+            name: '愛心陶器碎片',
+            id: 'minecraft:heart_pottery_sherd',
+            price: 0,
+            texture: 'textures/items/heart_pottery_sherd'
+        },
+        heartbreak_pottery_sherd: {
+            name: '心碎陶器碎片',
+            id: 'minecraft:heartbreak_pottery_sherd',
+            price: 0,
+            texture: 'textures/items/heartbreak_pottery_sherd'
+        },
+        howl_pottery_sherd: {
+            name: '狼嚎陶器碎片',
+            id: 'minecraft:howl_pottery_sherd',
+            price: 0,
+            texture: 'textures/items/howl_pottery_sherd'
+        },
+        miner_pottery_sherd: {
+            name: '礦工陶器碎片',
+            id: 'minecraft:miner_pottery_sherd',
+            price: 0,
+            texture: 'textures/items/miner_pottery_sherd'
+        },
+        mourner_pottery_sherd: {
+            name: '悼惜陶器碎片',
+            id: 'minecraft:mourner_pottery_sherd',
+            price: 0,
+            texture: 'textures/items/mourner_pottery_sherd'
+        },
+        plenty_pottery_sherd: {
+            name: '富饒陶器碎片',
+            id: 'minecraft:plenty_pottery_sherd',
+            price: 0,
+            texture: 'textures/items/plenty_pottery_sherd'
+        },
+        prize_pottery_sherd: {
+            name: '珍寶陶器碎片',
+            id: 'minecraft:prize_pottery_sherd',
+            price: 0,
+            texture: 'textures/items/prize_pottery_sherd'
+        },
+        scrape_pottery_sherd: {
+            name: '刮削陶器碎片',
+            id: 'minecraft:scrape_pottery_sherd',
+            price: 0,
+            texture: 'textures/items/scrape_pottery_sherd'
+        },
+        sheaf_pottery_sherd: {
+            name: '麥捆陶器碎片',
+            id: 'minecraft:sheaf_pottery_sherd',
+            price: 0,
+            texture: 'textures/items/sheaf_pottery_sherd'
+        },
+        shelter_pottery_sherd: {
+            name: '樹蔭陶器碎片',
+            id: 'minecraft:shelter_pottery_sherd',
+            price: 0,
+            texture: 'textures/items/shelter_pottery_sherd'
+        },
+        skull_pottery_sherd: {
+            name: '頭顱陶器碎片',
+            id: 'minecraft:skull_pottery_sherd',
+            price: 0,
+            texture: 'textures/items/skull_pottery_sherd'
+        },
+        snort_pottery_sherd: {
+            name: '嗅探陶器碎片',
+            id: 'minecraft:snort_pottery_sherd',
+            price: 0,
+            texture: 'textures/items/snort_pottery_sherd'
+        },
+        placeholder_templates_5: {
+            name: '佔位符',
+            texture: 'textures/ui/icon_none'
+        },
+        placeholder_templates_6: {
+            name: '佔位符',
+            texture: 'textures/ui/icon_none'
+        },
+        placeholder_templates_7: {
+            name: '佔位符',
+            texture: 'textures/ui/icon_none'
+        },
+        placeholder_templates_8: {
+            name: '佔位符',
+            texture: 'textures/ui/icon_none'
+        },
+        placeholder_templates_9: {
+            name: '佔位符',
+            texture: 'textures/ui/icon_none'
+        },
+
+        // 鍛造模板 (7 + 7 + 5 + 2)
+        netherite_upgrade_smithing_template: {
+            name: '獄髓升級模板',
+            id: 'minecraft:netherite_upgrade_smithing_template',
+            price: 0,
+            texture: 'textures/items/netherite_upgrade_smithing_template'
+        },
+        sentry_armor_trim_smithing_template: {
+            name: '哨兵盔甲紋樣',
+            id: 'minecraft:sentry_armor_trim_smithing_template',
+            price: 0,
+            texture: 'textures/items/sentry_armor_trim_smithing_template'
+        },
+        dune_armor_trim_smithing_template: {
+            name: '沙丘盔甲紋樣',
+            id: 'minecraft:dune_armor_trim_smithing_template',
+            price: 0,
+            texture: 'textures/items/dune_armor_trim_smithing_template'
+        },
+        coast_armor_trim_smithing_template: {
+            name: '海岸盔甲紋樣',
+            id: 'minecraft:coast_armor_trim_smithing_template',
+            price: 0,
+            texture: 'textures/items/coast_armor_trim_smithing_template'
+        },
+        wild_armor_trim_smithing_template: {
+            name: '荒野盔甲紋樣',
+            id: 'minecraft:wild_armor_trim_smithing_template',
+            price: 0,
+            texture: 'textures/items/wild_armor_trim_smithing_template'
+        },
+        ward_armor_trim_smithing_template: {
+            name: '伏守盔甲紋樣',
+            id: 'minecraft:ward_armor_trim_smithing_template',
+            price: 0,
+            texture: 'textures/items/ward_armor_trim_smithing_template'
+        },
+        eye_armor_trim_smithing_template: {
+            name: '眼眸盔甲紋樣',
+            id: 'minecraft:eye_armor_trim_smithing_template',
+            price: 0,
+            texture: 'textures/items/eye_armor_trim_smithing_template'
+        },
+        vex_armor_trim_smithing_template: {
+            name: '惱鬼盔甲紋樣',
+            id: 'minecraft:vex_armor_trim_smithing_template',
+            price: 0,
+            texture: 'textures/items/vex_armor_trim_smithing_template'
+        },
+        tide_armor_trim_smithing_template: {
+            name: '潮汐盔甲紋樣',
+            id: 'minecraft:tide_armor_trim_smithing_template',
+            price: 0,
+            texture: 'textures/items/tide_armor_trim_smithing_template'
+        },
+        snout_armor_trim_smithing_template: {
+            name: '豬鼻盔甲紋樣',
+            id: 'minecraft:snout_armor_trim_smithing_template',
+            price: 0,
+            texture: 'textures/items/snout_armor_trim_smithing_template'
+        },
+        rib_armor_trim_smithing_template: {
+            name: '肋骨盔甲紋樣',
+            id: 'minecraft:rib_armor_trim_smithing_template',
+            price: 0,
+            texture: 'textures/items/rib_armor_trim_smithing_template'
+        },
+        spire_armor_trim_smithing_template: {
+            name: '旋塔盔甲紋樣',
+            id: 'minecraft:spire_armor_trim_smithing_template',
+            price: 0,
+            texture: 'textures/items/spire_armor_trim_smithing_template'
+        },
+        wayfinder_armor_trim_smithing_template: {
+            name: '嚮導盔甲紋樣',
+            id: 'minecraft:wayfinder_armor_trim_smithing_template',
+            price: 0,
+            texture: 'textures/items/wayfinder_armor_trim_smithing_template'
+        },
+        raiser_armor_trim_smithing_template: {
+            name: '牧者盔甲紋樣',
+            id: 'minecraft:raiser_armor_trim_smithing_template',
+            price: 0,
+            texture: 'textures/items/raiser_armor_trim_smithing_template'
+        },
+        shaper_armor_trim_smithing_template: {
+            name: '工匠盔甲紋樣',
+            id: 'minecraft:shaper_armor_trim_smithing_template',
+            price: 0,
+            texture: 'textures/items/shaper_armor_trim_smithing_template'
+        },
+        host_armor_trim_smithing_template: {
+            name: '主人盔甲紋樣',
+            id: 'minecraft:host_armor_trim_smithing_template',
+            price: 0,
+            texture: 'textures/items/host_armor_trim_smithing_template'
+        },
+        silence_armor_trim_smithing_template: {
+            name: '寂靜盔甲紋樣',
+            id: 'minecraft:silence_armor_trim_smithing_template',
+            price: 0,
+            texture: 'textures/items/silence_armor_trim_smithing_template'
+        },
+        flow_armor_trim_smithing_template: {
+            name: '渦流盔甲紋樣',
+            id: 'minecraft:flow_armor_trim_smithing_template',
+            price: 0,
+            texture: 'textures/items/flow_armor_trim_smithing_template'
+        },
+        bolt_armor_trim_smithing_template: {
+            name: '鑲鉚盔甲紋樣',
+            id: 'minecraft:bolt_armor_trim_smithing_template',
+            price: 0,
+            texture: 'textures/items/bolt_armor_trim_smithing_template'
+        },
+        placeholder_templates_10: {
+            name: '佔位符',
+            texture: 'textures/ui/icon_none'
+        },
+        placeholder_templates_11: {
             name: '佔位符',
             texture: 'textures/ui/icon_none'
         },

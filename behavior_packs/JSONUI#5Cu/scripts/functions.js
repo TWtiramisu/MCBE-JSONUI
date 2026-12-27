@@ -97,7 +97,7 @@ export function formatPrice(price) {
 
 // 快捷購買檔位
 const QUICK_BUY_QUANTITIES = [1, 10, 32, 64, 128];
-const MAX_CUSTOM_BUY_COUNT = 32767;
+const MAX_CUSTOM_BUY_COUNT = 9 * 64; // 9 組 (576)
 
 // 執行購買扣款與發放物品（回傳是否成功）
 function executePurchase(player, itemObj, buyCount) {
@@ -165,7 +165,8 @@ function openCustomBuyCountForm(player, itemObj, categoryIndex, onBack) {
         .textField(
             `§f${itemObj.name} §7${itemObj.id}\n§r單價 §g$${itemObj.price} §8| §r持有 §g$${playerHaveMoney}`,
             `請輸入購買數量（1 ~ ${MAX_CUSTOM_BUY_COUNT}）`
-        );
+        )
+        .submitButton(`§f下一步`);
 
     customForm.show(player).then(r => {
         if (r.canceled) {
@@ -200,14 +201,14 @@ export function returnWhatPlayerBought(player, itemObj, buyCount, categoryIndex,
     if (canAfford) {
         whatPlayerBoughtForm
             .body(
-                `§f${itemObj.name} §7× ${buyCount}\n§r總計 §a$${playerTotalCost} §8| §r餘額 §g$${playerHaveMoney} §7→ §g$${playerHaveMoney - playerTotalCost}`
+                `§f${itemObj.name} §7× ${buyCount} §8| §r總計 §a$${playerTotalCost}\n§r餘額 §g$${playerHaveMoney} §7→ §g$${playerHaveMoney - playerTotalCost}`
             )
             .button(`確認購買`, 'textures/ui/confirm')
             .button(BACK_BUTTON_TEXT, '');
     } else {
         whatPlayerBoughtForm
             .body(
-                `§f${itemObj.name} §7× ${buyCount}\n§r總計 §c$${playerTotalCost} §8| §c餘額不足 §7($${playerHaveMoney})`
+                `§f${itemObj.name} §7× ${buyCount} §8| §r總計 §c$${playerTotalCost}\n§c餘額不足 §7($${playerHaveMoney})`
             )
             .button(`返回上一頁`, 'textures/ui/icon_import')
             .button(BACK_BUTTON_TEXT, '');
