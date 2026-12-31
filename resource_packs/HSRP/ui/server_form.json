@@ -1323,33 +1323,27 @@
                                         }
                                     },
                                     {
-                                        "price_clip_box": {
-                                            "type": "panel",
-                                            "size": [22, 8],
+                                        "button_price_label": {
+                                            "type": "label",
+                                            "text": "#text",
                                             "layer": 256,
-                                            "clips_children": true,
+                                            "color": [1.0, 1.0, 0.333],
+                                            "shadow": true,
+                                            "font_scale_factor": 0.6,
                                             "offset": [-1, 0],
                                             "anchor_from": "bottom_right",
                                             "anchor_to": "bottom_right",
-                                            "controls": [
+                                            "text_alignment": "right",
+                                            "bindings": [
                                                 {
-                                                    "button_price_label": {
-                                                        "type": "label",
-                                                        "text": "#form_button_text",
-                                                        "color": [1, 1, 1],
-                                                        "shadow": true,
-                                                        "font_scale_factor": 0.75,
-                                                        "anchor_from": "top_right",
-                                                        "anchor_to": "top_right",
-                                                        "text_alignment": "right",
-                                                        "bindings": [
-                                                            {
-                                                                "binding_name": "#form_button_text",
-                                                                "binding_type": "collection",
-                                                                "binding_collection_name": "form_buttons"
-                                                            }
-                                                        ]
-                                                    }
+                                                    "binding_name": "#form_button_text",
+                                                    "binding_type": "collection",
+                                                    "binding_collection_name": "form_buttons"
+                                                },
+                                                {
+                                                    "binding_type": "view",
+                                                    "source_property_name": "('%.8s' * #form_button_text)",
+                                                    "target_property_name": "#text"
                                                 }
                                             ]
                                         }
@@ -1422,38 +1416,33 @@
                                                                     "type": "image",
                                                                     "texture": "textures/custom_ui/custom_bg_hover",
                                                                     "alpha": 0.95,
-                                                                    "size": ["100%c + 6px", "100%c + 4px"],
+                                                                    "size": ["100%c + 8px", "100%c + 5px"],
                                                                     "anchor_from": "bottom_middle",
                                                                     "anchor_to": "top_middle",
                                                                     "offset": [0, 2],
                                                                     "layer": 500,
+                                                                    "allow_clipping": false,
                                                                     "controls": [
                                                                         {
-                                                                            "tooltip_text_clip": {
-                                                                                "type": "panel",
-                                                                                "size": ["100%c", 7.4],
-                                                                                "clips_children": true,
+                                                                            "tooltip_label": {
+                                                                                "type": "label",
+                                                                                "text": "#text",
+                                                                                "color": [1, 1, 1],
+                                                                                "shadow": true,
+                                                                                "font_scale_factor": 0.8,
+                                                                                "text_alignment": "center",
                                                                                 "layer": 502,
-                                                                                "controls": [
+                                                                                "allow_clipping": false,
+                                                                                "bindings": [
                                                                                     {
-                                                                                        "tooltip_label": {
-                                                                                            "type": "label",
-                                                                                            "text": "#form_button_text",
-                                                                                            "color": [1, 1, 1],
-                                                                                            "shadow": true,
-                                                                                            "font_scale_factor": 0.7,
-                                                                                            "anchor_from": "bottom_middle",
-                                                                                            "anchor_to": "bottom_middle",
-                                                                                            "offset": [0, -0.5],
-                                                                                            "text_alignment": "center",
-                                                                                            "bindings": [
-                                                                                                {
-                                                                                                    "binding_name": "#form_button_text",
-                                                                                                    "binding_type": "collection",
-                                                                                                    "binding_collection_name": "form_buttons"
-                                                                                                }
-                                                                                            ]
-                                                                                        }
+                                                                                        "binding_name": "#form_button_text",
+                                                                                        "binding_type": "collection",
+                                                                                        "binding_collection_name": "form_buttons"
+                                                                                    },
+                                                                                    {
+                                                                                        "binding_type": "view",
+                                                                                        "source_property_name": "(#form_button_text - ('%.8s' * #form_button_text))",
+                                                                                        "target_property_name": "#text"
                                                                                     }
                                                                                 ]
                                                                             }
@@ -2011,33 +2000,27 @@
                                         }
                                     },
                                     {
-                                        "price_clip_box": {
-                                            "type": "panel",
-                                            "size": [22, 8],
+                                        "button_price_label": {
+                                            "type": "label",
+                                            "text": "#text",
                                             "layer": 256,
-                                            "clips_children": true,
+                                            "color": [1.0, 1.0, 0.333],
+                                            "shadow": true,
+                                            "font_scale_factor": 0.6,
                                             "offset": [-1, 0],
                                             "anchor_from": "bottom_right",
                                             "anchor_to": "bottom_right",
-                                            "controls": [
+                                            "text_alignment": "right",
+                                            "bindings": [
                                                 {
-                                                    "button_price_label": {
-                                                        "type": "label",
-                                                        "text": "#form_button_text",
-                                                        "color": [1, 1, 1],
-                                                        "shadow": true,
-                                                        "font_scale_factor": 0.75,
-                                                        "anchor_from": "top_right",
-                                                        "anchor_to": "top_right",
-                                                        "text_alignment": "right",
-                                                        "bindings": [
-                                                            {
-                                                                "binding_name": "#form_button_text",
-                                                                "binding_type": "collection",
-                                                                "binding_collection_name": "form_buttons"
-                                                            }
-                                                        ]
-                                                    }
+                                                    "binding_name": "#form_button_text",
+                                                    "binding_type": "collection",
+                                                    "binding_collection_name": "form_buttons"
+                                                },
+                                                {
+                                                    "binding_type": "view",
+                                                    "source_property_name": "('%.8s' * #form_button_text)",
+                                                    "target_property_name": "#text"
                                                 }
                                             ]
                                         }
@@ -2110,38 +2093,33 @@
                                                                     "type": "image",
                                                                     "texture": "textures/custom_ui/custom_bg_hover",
                                                                     "alpha": 0.95,
-                                                                    "size": ["100%c + 6px", "100%c + 4px"],
+                                                                    "size": ["100%c + 8px", "100%c + 5px"],
                                                                     "anchor_from": "bottom_middle",
                                                                     "anchor_to": "top_middle",
                                                                     "offset": [0, 2],
                                                                     "layer": 500,
+                                                                    "allow_clipping": false,
                                                                     "controls": [
                                                                         {
-                                                                            "tooltip_text_clip": {
-                                                                                "type": "panel",
-                                                                                "size": ["100%c", 7.4],
-                                                                                "clips_children": true,
+                                                                            "tooltip_label": {
+                                                                                "type": "label",
+                                                                                "text": "#text",
+                                                                                "color": [1, 1, 1],
+                                                                                "shadow": true,
+                                                                                "font_scale_factor": 0.8,
+                                                                                "text_alignment": "center",
                                                                                 "layer": 502,
-                                                                                "controls": [
+                                                                                "allow_clipping": false,
+                                                                                "bindings": [
                                                                                     {
-                                                                                        "tooltip_label": {
-                                                                                            "type": "label",
-                                                                                            "text": "#form_button_text",
-                                                                                            "color": [1, 1, 1],
-                                                                                            "shadow": true,
-                                                                                            "font_scale_factor": 0.7,
-                                                                                            "anchor_from": "bottom_middle",
-                                                                                            "anchor_to": "bottom_middle",
-                                                                                            "offset": [0, -0.5],
-                                                                                            "text_alignment": "center",
-                                                                                            "bindings": [
-                                                                                                {
-                                                                                                    "binding_name": "#form_button_text",
-                                                                                                    "binding_type": "collection",
-                                                                                                    "binding_collection_name": "form_buttons"
-                                                                                                }
-                                                                                            ]
-                                                                                        }
+                                                                                        "binding_name": "#form_button_text",
+                                                                                        "binding_type": "collection",
+                                                                                        "binding_collection_name": "form_buttons"
+                                                                                    },
+                                                                                    {
+                                                                                        "binding_type": "view",
+                                                                                        "source_property_name": "(#form_button_text - ('%.8s' * #form_button_text))",
+                                                                                        "target_property_name": "#text"
                                                                                     }
                                                                                 ]
                                                                             }
