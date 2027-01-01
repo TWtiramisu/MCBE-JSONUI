@@ -113,7 +113,9 @@
                                         }
                                     },
                                     {
-                                        "ui_back_button_container@server_form.ui_back_button_container": {}
+                                        "ui_back_button_container@server_form.ui_back_button_container": {
+                                            "$form_tag": "§^"
+                                        }
                                     },
                                     {
                                         "ui_form_background@server_form.ui_form_background": {}
@@ -182,7 +184,9 @@
                                         }
                                     },
                                     {
-                                        "ui_back_button_container@server_form.ui_back_button_container": {}
+                                        "ui_back_button_container@server_form.ui_back_button_container": {
+                                            "$form_tag": "§!"
+                                        }
                                     },
                                     {
                                         "ui_form_background@server_form.ui_form_background": {}
@@ -317,7 +321,9 @@
                                         }
                                     },
                                     {
-                                        "ui_back_button_container@server_form.ui_back_button_container": {}
+                                        "ui_back_button_container@server_form.ui_back_button_container": {
+                                            "$form_tag": "§@"
+                                        }
                                     },
                                     {
                                         "ui_form_background@server_form.ui_form_background": {}
@@ -888,20 +894,55 @@
                 }
             },
             {
-                "back_hitbox@common_buttons.light_text_button": {
-                    "$pressed_button_name": "button.form_button_click",
-                    "$default_button_texture": "textures/custom_ui/custom_bg",
-                    "$hover_button_texture": "textures/custom_ui/custom_bg_hover",
-                    "$pressed_button_texture": "textures/custom_ui/custom_bg_hover",
-                    "$button_text": "#null",
+                "back_hitbox": {
+                    "type": "button",
+                    "default_control": "default",
+                    "hover_control": "hover",
+                    "pressed_control": "pressed",
                     "anchor_from": "top_left",
                     "anchor_to": "top_left",
                     "size": [14, 14],
                     "layer": 10,
+                    "sound_name": "random.click",
                     "bindings": [
                         {
                             "binding_type": "collection_details",
                             "binding_collection_name": "form_buttons"
+                        }
+                    ],
+                    "button_mappings": [
+                        {
+                            "from_button_id": "button.menu_select",
+                            "to_button_id": "button.form_button_click",
+                            "mapping_type": "pressed"
+                        },
+                        {
+                            "from_button_id": "button.menu_ok",
+                            "to_button_id": "button.form_button_click",
+                            "mapping_type": "focused"
+                        }
+                    ],
+                    "controls": [
+                        {
+                            "default": {
+                                "type": "image",
+                                "size": ["100%", "100%"],
+                                "texture": "textures/custom_ui/custom_bg"
+                            }
+                        },
+                        {
+                            "hover": {
+                                "type": "image",
+                                "size": ["100%", "100%"],
+                                "texture": "textures/custom_ui/custom_bg_hover"
+                            }
+                        },
+                        {
+                            "pressed": {
+                                "type": "image",
+                                "size": ["100%", "100%"],
+                                "texture": "textures/custom_ui/custom_bg_hover"
+                            }
                         }
                     ]
                 }
@@ -1570,8 +1611,15 @@
                     "collection_name": "form_buttons",
                     "bindings": [
                         {
-                            "binding_name": "#form_button_length",
-                            "binding_name_override": "#maximum_grid_items"
+                            "binding_name": "#title_text"
+                        },
+                        {
+                            "binding_name": "#form_button_length"
+                        },
+                        {
+                            "binding_type": "view",
+                            "source_property_name": "(#form_button_length * (not ((#title_text - '§^') = #title_text)))",
+                            "target_property_name": "#maximum_grid_items"
                         }
                     ]
                 }
@@ -1620,8 +1668,15 @@
                     "collection_name": "form_buttons",
                     "bindings": [
                         {
-                            "binding_name": "#form_button_length",
-                            "binding_name_override": "#maximum_grid_items"
+                            "binding_name": "#title_text"
+                        },
+                        {
+                            "binding_name": "#form_button_length"
+                        },
+                        {
+                            "binding_type": "view",
+                            "source_property_name": "(#form_button_length * (not ((#title_text - '§!') = #title_text)))",
+                            "target_property_name": "#maximum_grid_items"
                         }
                     ]
                 }
@@ -1670,8 +1725,15 @@
                     "collection_name": "form_buttons",
                     "bindings": [
                         {
-                            "binding_name": "#form_button_length",
-                            "binding_name_override": "#maximum_grid_items"
+                            "binding_name": "#title_text"
+                        },
+                        {
+                            "binding_name": "#form_button_length"
+                        },
+                        {
+                            "binding_type": "view",
+                            "source_property_name": "(#form_button_length * (not ((#title_text - '§$') = #title_text)))",
+                            "target_property_name": "#maximum_grid_items"
                         }
                     ]
                 }
@@ -1869,19 +1931,54 @@
                             }
                         },
                         {
-                            "button_hitbox@common_buttons.light_text_button": {
-                                "$pressed_button_name": "button.form_button_click",
+                            "button_hitbox": {
+                                "type": "button",
+                                "default_control": "default",
+                                "hover_control": "hover",
+                                "pressed_control": "pressed",
                                 "anchor_from": "top_left",
                                 "anchor_to": "top_left",
                                 "size": ["100%", "100%"],
-                                "$button_text": "#null",
-                                "$button_text_binding_type": "collection",
-                                "$button_text_grid_collection_name": "form_buttons",
-                                "$button_text_max_size": ["100%", 20],
+                                "sound_name": "random.click",
                                 "bindings": [
                                     {
                                         "binding_type": "collection_details",
                                         "binding_collection_name": "form_buttons"
+                                    }
+                                ],
+                                "button_mappings": [
+                                    {
+                                        "from_button_id": "button.menu_select",
+                                        "to_button_id": "button.form_button_click",
+                                        "mapping_type": "pressed"
+                                    },
+                                    {
+                                        "from_button_id": "button.menu_ok",
+                                        "to_button_id": "button.form_button_click",
+                                        "mapping_type": "focused"
+                                    }
+                                ],
+                                "controls": [
+                                    {
+                                        "default": {
+                                            "type": "image",
+                                            "size": ["100%", "100%"],
+                                            "texture": "$default_button_texture"
+                                        }
+                                    },
+                                    {
+                                        "hover": {
+                                            "type": "image",
+                                            "size": ["100%", "100%"],
+                                            "texture": "$hover_button_texture"
+                                        }
+                                    },
+                                    {
+                                        "pressed": {
+                                            "type": "image",
+                                            "size": ["100%", "100%"],
+                                            "texture": "$pressed_button_texture"
+                                        }
                                     }
                                 ]
                             }
@@ -1910,11 +2007,14 @@
                     "collection_name": "form_buttons",
                     "bindings": [
                         {
+                            "binding_name": "#title_text"
+                        },
+                        {
                             "binding_name": "#form_button_length"
                         },
                         {
                             "binding_type": "view",
-                            "source_property_name": "(#form_button_length - 12)",
+                            "source_property_name": "((#form_button_length - 12) * (not ((#title_text - '§@') = #title_text)))",
                             "target_property_name": "#maximum_grid_items"
                         }
                     ]
@@ -1953,176 +2053,159 @@
                         },
                         {
                             "binding_type": "view",
-                            "source_property_name": "(((#form_button_text - '§<back>') = #form_button_text) and ((#form_button_text - '§<cat>') = #form_button_text))",
+                            "source_property_name": "(not (#form_button_text = ''))",
                             "target_property_name": "#visible"
                         }
                     ],
                     "controls": [
                         {
-                            "button_content": {
-                                "type": "panel",
-                                "size": "$button_size",
+                            "button_icon": {
+                                "type": "image",
+                                "layer": 200,
+                                "size": "$icon_size",
+                                "offset": [0, 0],
                                 "bindings": [
                                     {
+                                        "binding_name": "#form_button_texture",
+                                        "binding_name_override": "#texture",
+                                        "binding_type": "collection",
+                                        "binding_collection_name": "form_buttons"
+                                    },
+                                    {
+                                        "binding_name": "#form_button_texture_file_system",
+                                        "binding_name_override": "#texture_file_system",
+                                        "binding_type": "collection",
+                                        "binding_collection_name": "form_buttons"
+                                    },
+                                    {
                                         "binding_type": "view",
-                                        "source_control_name": "button_icon",
-                                        "resolve_sibling_scope": true,
-                                        "source_property_name": "(not (#texture = ''))",
+                                        "source_property_name": "(not ((#texture = '') or (#texture = 'loading')))",
                                         "target_property_name": "#visible"
+                                    }
+                                ]
+                            }
+                        },
+                        {
+                            "button_price_label": {
+                                "type": "label",
+                                "text": "#text",
+                                "layer": 256,
+                                "color": [1.0, 1.0, 0.333],
+                                "shadow": true,
+                                "font_scale_factor": 0.6,
+                                "offset": [-1, 0],
+                                "anchor_from": "bottom_right",
+                                "anchor_to": "bottom_right",
+                                "text_alignment": "right",
+                                "bindings": [
+                                    {
+                                        "binding_name": "#form_button_text",
+                                        "binding_type": "collection",
+                                        "binding_collection_name": "form_buttons"
+                                    },
+                                    {
+                                        "binding_type": "view",
+                                        "source_property_name": "('%.8s' * #form_button_text)",
+                                        "target_property_name": "#text"
+                                    }
+                                ]
+                            }
+                        },
+                        {
+                            "button_hitbox": {
+                                "type": "button",
+                                "default_control": "default",
+                                "hover_control": "hover",
+                                "pressed_control": "pressed",
+                                "anchor_from": "top_left",
+                                "anchor_to": "top_left",
+                                "size": "$button_size",
+                                "sound_name": "random.click",
+                                "bindings": [
+                                    {
+                                        "binding_type": "collection_details",
+                                        "binding_collection_name": "form_buttons"
+                                    }
+                                ],
+                                "button_mappings": [
+                                    {
+                                        "from_button_id": "button.menu_select",
+                                        "to_button_id": "button.form_button_click",
+                                        "mapping_type": "pressed"
+                                    },
+                                    {
+                                        "from_button_id": "button.menu_ok",
+                                        "to_button_id": "button.form_button_click",
+                                        "mapping_type": "focused"
                                     }
                                 ],
                                 "controls": [
                                     {
-                                        "button_icon": {
+                                        "default": {
                                             "type": "image",
-                                            "layer": 200,
-                                            "size": "$icon_size",
-                                            "offset": [0, 0],
-                                            "bindings": [
-                                                {
-                                                    "binding_name": "#form_button_texture",
-                                                    "binding_name_override": "#texture",
-                                                    "binding_type": "collection",
-                                                    "binding_collection_name": "form_buttons"
-                                                },
-                                                {
-                                                    "binding_name": "#form_button_texture_file_system",
-                                                    "binding_name_override": "#texture_file_system",
-                                                    "binding_type": "collection",
-                                                    "binding_collection_name": "form_buttons"
-                                                },
-                                                {
-                                                    "binding_type": "view",
-                                                    "source_property_name": "(not ((#texture = '') or (#texture = 'loading')))",
-                                                    "target_property_name": "#visible"
-                                                }
-                                            ]
+                                            "size": ["100%", "100%"],
+                                            "texture": "$default_button_texture"
                                         }
                                     },
                                     {
-                                        "button_price_label": {
-                                            "type": "label",
-                                            "text": "#text",
-                                            "layer": 256,
-                                            "color": [1.0, 1.0, 0.333],
-                                            "shadow": true,
-                                            "font_scale_factor": 0.6,
-                                            "offset": [-1, 0],
-                                            "anchor_from": "bottom_right",
-                                            "anchor_to": "bottom_right",
-                                            "text_alignment": "right",
-                                            "bindings": [
-                                                {
-                                                    "binding_name": "#form_button_text",
-                                                    "binding_type": "collection",
-                                                    "binding_collection_name": "form_buttons"
-                                                },
-                                                {
-                                                    "binding_type": "view",
-                                                    "source_property_name": "('%.8s' * #form_button_text)",
-                                                    "target_property_name": "#text"
-                                                }
-                                            ]
+                                        "pressed": {
+                                            "type": "image",
+                                            "size": ["100%", "100%"],
+                                            "texture": "$pressed_button_texture"
                                         }
                                     },
                                     {
-                                        "button_hitbox": {
-                                            "type": "button",
-                                            "default_control": "default",
-                                            "hover_control": "hover",
-                                            "pressed_control": "pressed",
-                                            "anchor_from": "top_left",
-                                            "anchor_to": "top_left",
-                                            "size": "$button_size",
-                                            "sound_name": "random.click",
-                                            "bindings": [
-                                                {
-                                                    "binding_type": "collection_details",
-                                                    "binding_collection_name": "form_buttons"
-                                                }
-                                            ],
-                                            "button_mappings": [
-                                                {
-                                                    "from_button_id": "button.menu_select",
-                                                    "to_button_id": "button.form_button_click",
-                                                    "mapping_type": "pressed"
-                                                },
-                                                {
-                                                    "from_button_id": "button.menu_ok",
-                                                    "to_button_id": "button.form_button_click",
-                                                    "mapping_type": "focused"
-                                                }
-                                            ],
+                                        "hover": {
+                                            "type": "panel",
+                                            "size": ["100%", "100%"],
                                             "controls": [
                                                 {
-                                                    "default": {
+                                                    "hover_bg": {
                                                         "type": "image",
                                                         "size": ["100%", "100%"],
-                                                        "texture": "$default_button_texture"
+                                                        "texture": "$hover_button_texture"
                                                     }
                                                 },
                                                 {
-                                                    "pressed": {
+                                                    "hover_border": {
                                                         "type": "image",
                                                         "size": ["100%", "100%"],
-                                                        "texture": "$pressed_button_texture"
+                                                        "texture": "textures/ui/focus_border_white",
+                                                        "layer": 260
                                                     }
                                                 },
                                                 {
-                                                    "hover": {
-                                                        "type": "panel",
-                                                        "size": ["100%", "100%"],
+                                                    "tooltip_popup": {
+                                                        "type": "image",
+                                                        "texture": "textures/custom_ui/custom_bg_hover",
+                                                        "alpha": 0.95,
+                                                        "size": ["100%c + 8px", "100%c + 5px"],
+                                                        "anchor_from": "bottom_middle",
+                                                        "anchor_to": "top_middle",
+                                                        "offset": [0, 2],
+                                                        "layer": 500,
+                                                        "allow_clipping": false,
                                                         "controls": [
                                                             {
-                                                                "hover_bg": {
-                                                                    "type": "image",
-                                                                    "size": ["100%", "100%"],
-                                                                    "texture": "$hover_button_texture"
-                                                                }
-                                                            },
-                                                            {
-                                                                "hover_border": {
-                                                                    "type": "image",
-                                                                    "size": ["100%", "100%"],
-                                                                    "texture": "textures/ui/focus_border_white",
-                                                                    "layer": 260
-                                                                }
-                                                            },
-                                                            {
-                                                                "tooltip_popup": {
-                                                                    "type": "image",
-                                                                    "texture": "textures/custom_ui/custom_bg_hover",
-                                                                    "alpha": 0.95,
-                                                                    "size": ["100%c + 8px", "100%c + 5px"],
-                                                                    "anchor_from": "bottom_middle",
-                                                                    "anchor_to": "top_middle",
-                                                                    "offset": [0, 2],
-                                                                    "layer": 500,
+                                                                "tooltip_label": {
+                                                                    "type": "label",
+                                                                    "text": "#text",
+                                                                    "color": [1, 1, 1],
+                                                                    "shadow": true,
+                                                                    "font_scale_factor": 0.8,
+                                                                    "text_alignment": "center",
+                                                                    "layer": 502,
                                                                     "allow_clipping": false,
-                                                                    "controls": [
+                                                                    "bindings": [
                                                                         {
-                                                                            "tooltip_label": {
-                                                                                "type": "label",
-                                                                                "text": "#text",
-                                                                                "color": [1, 1, 1],
-                                                                                "shadow": true,
-                                                                                "font_scale_factor": 0.8,
-                                                                                "text_alignment": "center",
-                                                                                "layer": 502,
-                                                                                "allow_clipping": false,
-                                                                                "bindings": [
-                                                                                    {
-                                                                                        "binding_name": "#form_button_text",
-                                                                                        "binding_type": "collection",
-                                                                                        "binding_collection_name": "form_buttons"
-                                                                                    },
-                                                                                    {
-                                                                                        "binding_type": "view",
-                                                                                        "source_property_name": "(#form_button_text - ('%.8s' * #form_button_text))",
-                                                                                        "target_property_name": "#text"
-                                                                                    }
-                                                                                ]
-                                                                            }
+                                                                            "binding_name": "#form_button_text",
+                                                                            "binding_type": "collection",
+                                                                            "binding_collection_name": "form_buttons"
+                                                                        },
+                                                                        {
+                                                                            "binding_type": "view",
+                                                                            "source_property_name": "(#form_button_text - ('%.8s' * #form_button_text))",
+                                                                            "target_property_name": "#text"
                                                                         }
                                                                     ]
                                                                 }
